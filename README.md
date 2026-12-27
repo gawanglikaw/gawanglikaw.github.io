@@ -3,9 +3,13 @@
 Plain HTML, CSS and JavaScript. No build step, no npm install, no database.
 Open `index.html` in a browser and it works.
 
-**Products:** macramé bracelets with natural crystal beads — 32 crystals, 17 rope colours.
-**Material:** 0.8 mm Chinese knotting cord.
-**Price:** ₱119 each — one fixed 16 cm adjustable fit.
+**Products:** three categories under the **Products** nav dropdown (hover on desktop):
+- **Bracelets** — macramé with natural crystal beads: 32 crystals, 17 rope colours, ₱119 each (16 cm adjustable, 0.8 mm Chinese knotting cord).
+- **Earrings** — 5 handmade wire-wrapped crystal earring designs (₱230–₱350), with crystal and metal variations.
+- **Necklaces** — 12 handcrafted crystal pendant necklaces (₱200–₱250).
+
+Earrings and necklaces were exported from the old Supabase catalogue and now live
+as static data, so the site needs no database.
 **Look:** taken from the shop logo — wine `#4e020b`, gold `#c9a44c`, ivory `#fbf7f0`.
 
 ## Files
@@ -14,7 +18,9 @@ Open `index.html` in a browser and it works.
 index.html         page structure and copy
 css/styles.css     all styling and colour tokens
 js/products.js     shop details + bracelets + rope colours  ← edit this
-js/app.js          catalogue, stone + colour picker, basket, order image
+js/catalogue.js    exported earrings & necklaces catalogue (static)
+js/app.js          category switch, product dialogs, basket, order image
+images/catalog/    earrings & necklace photos (37 files)
 images/logo.png            full logo, original size (master)
 images/logo_720.png        full logo used in the hero
 images/knot_emblem.png     knot only, original size (master)
@@ -110,9 +116,19 @@ Open `js/products.js`.
    `image: "images/your-file.jpg"`. Keep each photo under ~300 KB. If `image`
    is empty, a coloured tile with initials shows instead.
 
+## Earrings & necklaces
+
+`js/catalogue.js` holds the 17 exported designs (5 earrings, 12 necklaces), their
+prices, descriptions, stock variations and photo paths (`images/catalog/*.webp`).
+Earrings with multiple stones/metals show variation chips; each variation has its
+own photo. Necklaces have one fixed variation. The item dialog and the basket
+share the same order flow as bracelets, so all three categories can be ordered
+together in one basket.
+
 ## Basket and order summary
 
-There is no checkout. Each popup asks for **rope colour**, then adds the piece to a basket.
+There is no checkout. Bracelet popups ask for **rope colour**; earring/necklace
+popups ask for a **variation**, then add the piece to the same basket.
 
 - The basket is stored in `localStorage` (key `luckyloops-basket-v1`), so it
   survives a refresh. "Clear basket" empties it.

@@ -112,11 +112,11 @@ var CATALOGUE = {
           "id": "0d82ace0-9c49-4501-b347-8e200563c418",
           "crystal": "",
           "material": "Stainless Steel",
-          "stock": 1,
+          "stock": 0,
           "image": ""
         }
       ],
-      "soldOut": false
+      "soldOut": true
     },
     {
       "id": "315132f5-482c-4087-b681-730a0d8f015d",
@@ -220,11 +220,11 @@ var CATALOGUE = {
           "id": "c26c86a8-cdf5-45b1-b289-971fdd2efb49",
           "crystal": "",
           "material": "Stainless Steel",
-          "stock": 1,
+          "stock": 0,
           "image": ""
         }
       ],
-      "soldOut": false
+      "soldOut": true
     },
     {
       "id": "788df939-2d19-416a-a17a-056bf0ee0bde",

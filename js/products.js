@@ -15,7 +15,7 @@
 
 const SHOP = {
   name: "Gawang Likaw",
-  tagline: "macramé & natural crystals",
+  tagline: "Handmade jewelry",
   maker: "One pair of hands, a spool of cord, a bowl of stones",
   madeIn: "Biñan, Laguna",
   leadTime: "1–2 days, knotted to order · 3–5 days for sold-out colour",
@@ -27,8 +27,8 @@ const SHOP = {
 
   // Put your logo in images/ and set the path here, e.g. "images/logo.png".
   // Leave "" to use the simple GL monogram.
-  logo: "images/knot_emblem_96.png",
-  logoFull: "images/logo_720.png",
+  logo: "images/new_knot_emblem.png",
+  logoFull: "images/new_knot_emblem.png",
 
   // Hero photo. Save a wide photo (1600 × 900 or larger) as images/hero.jpg,
   // then set the path here. It fades into the wine background on the right

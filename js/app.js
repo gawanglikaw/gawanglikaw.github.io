@@ -39,6 +39,22 @@
     })[0];
   }
 
+  // Earrings and necklaces exported from the old Supabase catalogue.
+  var CATALOGUE_PRODUCTS =
+    typeof CATALOGUE !== "undefined" && CATALOGUE && Array.isArray(CATALOGUE.products)
+      ? CATALOGUE.products
+      : [];
+
+  function findCatalogueProduct(id) {
+    return CATALOGUE_PRODUCTS.filter(function (product) {
+      return product.id === id;
+    })[0];
+  }
+
+  function capitalize(value) {
+    return String(value || "").charAt(0).toUpperCase() + String(value || "").slice(1);
+  }
+
   // One fixed size and price for every bracelet; ignore any old sizeId in saved baskets.
   function findSize() {
     return SIZES[0];
@@ -70,12 +86,26 @@
 
       return parsed
         .map(function (item) {
-          if (!item || !findProduct(item.productId) || !findSize(item.sizeId)) return null;
-          if (!findColour(item.colour)) return null;
+          if (!item) return null;
           var qty = Math.max(1, Math.min(99, parseInt(item.qty, 10) || 1));
+          if (item.kind === "item") {
+            var catalogueProduct = findCatalogueProduct(item.productId);
+            if (!catalogueProduct) return null;
+            var hasVariant = catalogueProduct.variants.some(function (v) {
+              return v.id === item.variantId;
+            });
+            return {
+              kind: "item",
+              productId: catalogueProduct.id,
+              variantId: hasVariant ? item.variantId : "",
+              qty: qty,
+            };
+          }
+          if (!findProduct(item.productId) || !findColour(item.colour)) return null;
           return {
+            kind: "bracelet",
             productId: item.productId,
-            sizeId: item.sizeId,
+            sizeId: findSize().id,
             colour: item.colour,
             qty: qty,
           };
@@ -94,22 +124,92 @@
     }
   }
 
-  function addItem(product, sizeId, colour) {
-    var index = -1;
-    basket.forEach(function (item, i) {
-      if (item.productId === product.id && item.sizeId === sizeId && item.colour === colour) {
-        index = i;
-      }
-    });
+  function basketKey(item) {
+    return (
+      (item.kind || "bracelet") +
+      "|" +
+      item.productId +
+      "|" +
+      (item.colour || "") +
+      "|" +
+      (item.variantId || "")
+    );
+  }
 
-    if (index !== -1) {
-      basket[index].qty = Math.min(99, basket[index].qty + 1);
+  function addBasketEntry(entry) {
+    var key = basketKey(entry);
+    var existing = basket.filter(function (item) {
+      return basketKey(item) === key;
+    })[0];
+
+    if (existing) {
+      existing.qty = Math.min(99, existing.qty + entry.qty);
     } else {
-      basket.push({ productId: product.id, sizeId: sizeId, colour: colour, qty: 1 });
+      basket.push(entry);
     }
 
     saveBasket();
     renderBasket();
+  }
+
+  function addBracelet(product, colour) {
+    addBasketEntry({
+      kind: "bracelet",
+      productId: product.id,
+      sizeId: findSize().id,
+      colour: colour,
+      qty: 1,
+    });
+  }
+
+  function addCatalogueItem(product, variantId) {
+    addBasketEntry({
+      kind: "item",
+      productId: product.id,
+      variantId: variantId || "",
+      qty: 1,
+    });
+  }
+
+  function basketProduct(item) {
+    return item && item.kind === "item"
+      ? findCatalogueProduct(item.productId)
+      : findProduct(item && item.productId);
+  }
+
+  function itemUnitPrice(item) {
+    if (item.kind === "item") {
+      var product = findCatalogueProduct(item.productId);
+      return product ? product.price : 0;
+    }
+    var size = findSize(item.sizeId);
+    return size ? size.price : 0;
+  }
+
+  function itemMeta(item) {
+    if (item.kind !== "item") {
+      return findSize().label + " · " + item.colour;
+    }
+    var product = findCatalogueProduct(item.productId);
+    if (!product) return "";
+    var variant = product.variants.filter(function (v) {
+      return v.id === item.variantId;
+    })[0];
+    var parts = [];
+    if (variant && variant.crystal) parts.push(variant.crystal);
+    if (variant && variant.material) parts.push(variant.material);
+    return capitalize(product.category) + (parts.length ? " · " + parts.join(" / ") : "");
+  }
+
+  function itemImage(item) {
+    if (item.kind !== "item") return "";
+    var product = findCatalogueProduct(item.productId);
+    if (!product) return "";
+    var variant = product.variants.filter(function (v) {
+      return v.id === item.variantId;
+    })[0];
+    if (variant && variant.image) return variant.image;
+    return product.images.length ? product.images[0].local : "";
   }
 
   function removeItem(index) {
@@ -135,8 +235,7 @@
 
   function basketTotal() {
     return basket.reduce(function (sum, item) {
-      var size = findSize(item.sizeId);
-      return sum + (size ? size.price * item.qty : 0);
+      return sum + itemUnitPrice(item) * item.qty;
     }, 0);
   }
 
@@ -356,9 +455,82 @@
     probe.src = SHOP.swatchSprite;
   }
 
-  /* ---------- filtering ---------- */
+  /* ---------- categories & filtering ---------- */
 
   var query = "";
+  var activeCategory = "bracelets";
+
+  var CATEGORY_INFO = {
+    bracelets: {
+      title: "Pick your stone",
+      note:
+        "Every bracelet is ₱119 in a 16 cm adjustable fit. Any crystal, any rope colour. " +
+        "Knotted after you order, so no two are identical. Stone availability changes, so " +
+        "message us to check. Actual product photos, just enhanced for clarity.",
+      search: "Search crystals…",
+      hint: "Tap any bracelet to see the combinations — pick your stone and rope colour.",
+      guide: '<span>16 cm adjustable <strong>₱119</strong></span>',
+    },
+    earrings: {
+      title: "Handmade earrings",
+      note:
+        "Wire-wrapped natural crystal earrings, finished with tarnish-resistant stainless steel " +
+        "or gold-plated wire. Each pair comes in a gift box with a free mini polishing cloth. " +
+        "Select your stone variation when you tap a pair.",
+      search: "Search earrings…",
+      hint: "Tap a pair to choose its crystal and metal finish, then add it to your basket.",
+      guide: '<span>Wire-wrapped earrings <strong>₱230–₱350</strong></span>',
+    },
+    necklaces: {
+      title: "Crystal pendant necklaces",
+      note:
+        "Handcrafted spiral and teardrop pendant necklaces set with natural crystals on an " +
+        "adjustable braided cord. Each design is ready to ship in limited quantities — message " +
+        "us if you would like to confirm availability.",
+      search: "Search necklaces…",
+      hint: "Tap a necklace to view its details and add it to your basket.",
+      guide: '<span>Pendant necklaces <strong>₱200–₱250</strong></span>',
+    },
+  };
+
+  function setCategory(category, scroll) {
+    if (!CATEGORY_INFO[category]) category = "bracelets";
+    activeCategory = category;
+    query = "";
+
+    var info = CATEGORY_INFO[category];
+    var title = document.getElementById("catalog-title");
+    var note = document.getElementById("catalog-note");
+    var hint = document.getElementById("catalog-hint");
+    var guide = document.getElementById("catalog-price-guide");
+    var search = document.getElementById("search");
+
+    if (title) title.textContent = info.title;
+    if (note) note.textContent = info.note;
+    if (hint) hint.textContent = info.hint;
+    if (guide) guide.innerHTML = info.guide;
+    if (search) {
+      search.value = "";
+      search.placeholder = info.search;
+    }
+
+    document.querySelectorAll("[data-category]").forEach(function (link) {
+      if (link.hasAttribute("aria-pressed")) {
+        link.setAttribute("aria-pressed", String(link.dataset.category === category));
+      } else {
+        link.classList.toggle("is-active", link.dataset.category === category);
+      }
+    });
+    document.querySelectorAll("[data-category-link]").forEach(function (link) {
+      link.classList.toggle("is-active", link.dataset.categoryLink === category);
+    });
+
+    renderGrid();
+    if (scroll) {
+      var section = document.getElementById("catalog");
+      if (section) section.scrollIntoView({ behavior: "smooth" });
+    }
+  }
 
   function visibleProducts() {
     var term = query.trim().toLowerCase();
@@ -451,41 +623,117 @@
     return card;
   }
 
+  function renderCatalogueCard(product) {
+    var card = el("button", "card" + (product.soldOut ? " is-soldout" : ""));
+    card.type = "button";
+    card.setAttribute("aria-label", "View " + product.name);
+
+    var art = el("div", "card-art");
+    var firstImage = product.images.length ? product.images[0].local : "";
+    if (firstImage) {
+      var img = document.createElement("img");
+      img.src = firstImage;
+      img.alt = product.name;
+      img.loading = "lazy";
+      art.appendChild(img);
+    } else {
+      art.appendChild(el("span", "loop-mark", initials(product.name)));
+    }
+    if (product.soldOut) {
+      art.appendChild(el("span", "badge badge-soldout", "Sold out"));
+    } else if (product.design_code) {
+      art.appendChild(el("span", "badge", product.design_code));
+    }
+    card.appendChild(art);
+
+    var body = el("div", "card-body");
+    body.appendChild(el("span", "card-cat", capitalize(product.category)));
+    body.appendChild(el("span", "card-name", product.name));
+    body.appendChild(el("span", "card-price", formatPrice(product.price)));
+    body.appendChild(el("p", "card-blurb", product.blurb));
+    card.appendChild(body);
+
+    card.addEventListener("click", function () {
+      openItem(product);
+    });
+    return card;
+  }
+
   function renderGrid() {
     var grid = document.getElementById("product-grid");
     var empty = document.getElementById("empty");
     var count = document.getElementById("result-count");
     if (!grid) return;
 
-    var list = visibleProducts();
     grid.innerHTML = "";
 
-    var dividerShown = false;
-    list.forEach(function (product) {
-      if (product.soldOut && !dividerShown) {
-        grid.appendChild(el("p", "grid-divider", "Restocking soon"));
-        dividerShown = true;
+    if (activeCategory === "bracelets") {
+      var list = visibleProducts();
+      var dividerShown = false;
+      list.forEach(function (product) {
+        if (product.soldOut && !dividerShown) {
+          grid.appendChild(el("p", "grid-divider", "Restocking soon"));
+          dividerShown = true;
+        }
+        grid.appendChild(renderCard(product));
+      });
+
+      if (empty) empty.hidden = list.length > 0;
+      if (count) {
+        if (list.length === 0) {
+          count.textContent = "No pieces found.";
+        } else if (!query) {
+          var restocking = list.filter(function (product) {
+            return product.soldOut;
+          }).length;
+          count.textContent =
+            list.length +
+            " crystals · " +
+            formatPrice(MIN_PRICE) +
+            " each" +
+            (restocking ? " · " + restocking + " restocking" : "");
+        } else {
+          count.textContent = list.length + " of " + PRODUCTS.length + " pieces shown";
+        }
       }
-      grid.appendChild(renderCard(product));
+      return;
+    }
+
+    var term = query.trim().toLowerCase();
+    var items = CATALOGUE_PRODUCTS.filter(function (product) {
+      if (product.category !== activeCategory) return false;
+      if (!term) return true;
+      return [product.name, product.design_code, product.blurb, product.description]
+        .join(" ")
+        .toLowerCase()
+        .indexOf(term) !== -1;
+    }).sort(function (a, b) {
+      if (Boolean(a.soldOut) !== Boolean(b.soldOut)) return a.soldOut ? 1 : -1;
+      return a.name.localeCompare(b.name);
     });
 
-    if (empty) empty.hidden = list.length > 0;
+    var divider = false;
+    items.forEach(function (product) {
+      if (product.soldOut && !divider) {
+        grid.appendChild(el("p", "grid-divider", "Sold out"));
+        divider = true;
+      }
+      grid.appendChild(renderCatalogueCard(product));
+    });
 
+    if (empty) empty.hidden = items.length > 0;
     if (count) {
-      if (list.length === 0) {
+      if (items.length === 0) {
         count.textContent = "No pieces found.";
-      } else if (!query) {
-        var restocking = list.filter(function (product) {
-          return product.soldOut;
-        }).length;
-        count.textContent =
-          list.length +
-          " crystals · " +
-          formatPrice(MIN_PRICE) +
-          " each" +
-          (restocking ? " · " + restocking + " restocking" : "");
       } else {
-        count.textContent = list.length + " of " + PRODUCTS.length + " pieces shown";
+        count.textContent =
+          items.length +
+          " " +
+          (activeCategory === "earrings" ? "pairs" : "necklaces") +
+          " · " +
+          formatPrice(Math.min.apply(null, items.map(function (p) { return p.price; }))) +
+          "–" +
+          formatPrice(Math.max.apply(null, items.map(function (p) { return p.price; })));
       }
     }
   }
@@ -849,6 +1097,177 @@
     if (lastFocused && typeof lastFocused.focus === "function") lastFocused.focus();
   }
 
+  /* ---------- earrings & necklaces dialog ---------- */
+
+  var itemDialog = document.getElementById("item-dialog");
+  var lastItemFocus = null;
+  var currentItem = null;
+  var currentVariantId = "";
+  var currentImage = "";
+
+  function itemOptionLabel(variant) {
+    return [variant.crystal, variant.material].filter(Boolean).join(" · ") || "Standard";
+  }
+
+  function selectedItemVariant() {
+    if (!currentItem) return null;
+    return currentItem.variants.filter(function (v) {
+      return v.id === currentVariantId;
+    })[0] || null;
+  }
+
+  function renderItemImage() {
+    var main = document.getElementById("item-main-image");
+    var art = document.getElementById("item-art");
+    if (!main || !art) return;
+    main.src = currentImage;
+    main.alt = currentItem ? currentItem.name : "";
+
+    var old = art.querySelector(".item-thumbs");
+    if (old) old.remove();
+    if (currentItem && currentItem.images.length > 1) {
+      var thumbs = el("div", "item-thumbs");
+      currentItem.images.forEach(function (im) {
+        var button = el(
+          "button",
+          "item-thumb" + (im.local === currentImage ? " is-selected" : ""),
+        );
+        button.type = "button";
+        button.setAttribute("aria-label", "View another photo of " + currentItem.name);
+        var thumb = document.createElement("img");
+        thumb.src = im.local;
+        thumb.alt = "";
+        button.appendChild(thumb);
+        button.addEventListener("click", function () {
+          currentImage = im.local;
+          renderItemImage();
+        });
+        thumbs.appendChild(button);
+      });
+      art.appendChild(thumbs);
+    }
+  }
+
+  function renderItemDetails() {
+    var details = document.getElementById("item-details");
+    if (!details || !currentItem) return;
+    details.innerHTML = "";
+    var variant = selectedItemVariant();
+    var rows = [
+      ["Category", capitalize(currentItem.category)],
+      ["Code", currentItem.design_code],
+    ];
+    if (variant && variant.crystal) rows.push(["Crystal", variant.crystal]);
+    if (variant && variant.material) rows.push(["Metal", variant.material]);
+    rows.push(["Availability", variant && variant.stock > 0 ? variant.stock + " available" : "Sold out"]);
+
+    rows.forEach(function (pair) {
+      var row = document.createElement("li");
+      row.appendChild(el("span", "", pair[0]));
+      row.appendChild(el("span", "", pair[1]));
+      details.appendChild(row);
+    });
+  }
+
+  function renderItemOptions() {
+    var host = document.getElementById("item-options");
+    var wrap = document.getElementById("item-options-wrap");
+    if (!host || !wrap || !currentItem) return;
+    var variants = currentItem.variants || [];
+    wrap.hidden = variants.length < 2;
+    host.innerHTML = "";
+
+    variants.forEach(function (variant) {
+      var button = el(
+        "button",
+        "item-option" + (variant.id === currentVariantId ? " is-selected" : ""),
+      );
+      button.type = "button";
+      button.disabled = variant.stock <= 0;
+      button.textContent =
+        itemOptionLabel(variant) + (variant.stock <= 0 ? " (sold out)" : "");
+      button.addEventListener("click", function () {
+        currentVariantId = variant.id;
+        if (variant.image) currentImage = variant.image;
+        document.getElementById("item-option-name").textContent =
+          itemOptionLabel(variant);
+        renderItemOptions();
+        renderItemImage();
+        renderItemDetails();
+        updateItemAdd();
+      });
+      host.appendChild(button);
+    });
+  }
+
+  function updateItemAdd() {
+    var add = document.getElementById("item-add");
+    var variant = selectedItemVariant();
+    var soldOut = !variant || variant.stock <= 0;
+    if (add) {
+      add.disabled = soldOut;
+      add.textContent = soldOut ? "Sold out — message us" : "Add to basket";
+    }
+  }
+
+  function openItem(product) {
+    if (!itemDialog) return;
+    currentItem = product;
+    var variants = product.variants || [];
+    var first =
+      variants.filter(function (v) {
+        return v.stock > 0;
+      })[0] || variants[0] || null;
+    currentVariantId = first ? first.id : "";
+    currentImage = first && first.image
+      ? first.image
+      : product.images.length
+        ? product.images[0].local
+        : "";
+
+    document.getElementById("item-category").textContent =
+      product.category === "earrings" ? "Handmade earrings" : "Pendant necklace";
+    document.getElementById("item-title").textContent = product.name;
+    document.getElementById("item-price").textContent = formatPrice(product.price);
+    document.getElementById("item-code").textContent = product.design_code || "";
+    document.getElementById("item-option-name").textContent = first
+      ? itemOptionLabel(first)
+      : "";
+
+    var desc = document.getElementById("item-description");
+    desc.innerHTML = "";
+    String(product.description || "")
+      .split(/\n{2,}/)
+      .map(function (part) {
+        return part.trim();
+      })
+      .filter(Boolean)
+      .forEach(function (paragraph) {
+        desc.appendChild(el("p", "", paragraph));
+      });
+
+    renderItemOptions();
+    renderItemImage();
+    renderItemDetails();
+    updateItemAdd();
+
+    lastItemFocus = document.activeElement;
+    if (typeof itemDialog.showModal === "function") {
+      itemDialog.showModal();
+    } else {
+      itemDialog.setAttribute("open", "");
+    }
+    document.documentElement.style.overflow = "hidden";
+  }
+
+  function closeItem() {
+    if (!itemDialog) return;
+    if (typeof itemDialog.close === "function") itemDialog.close();
+    else itemDialog.removeAttribute("open");
+    document.documentElement.style.overflow = "";
+    if (lastItemFocus && typeof lastItemFocus.focus === "function") lastItemFocus.focus();
+  }
+
   /* ---------- basket drawer ---------- */
 
   var drawer = document.getElementById("cart-drawer");
@@ -923,29 +1342,40 @@
     list.innerHTML = "";
 
     basket.forEach(function (item, index) {
-      var product = findProduct(item.productId);
-      var size = findSize(item.sizeId);
-      if (!product || !size) return;
+      var product = basketProduct(item);
+      if (!product) return;
 
       var line = el("li", "cart-item");
 
       var main = el("div", "cart-item-main");
       var head = el("div", "cart-item-head");
 
-      var colour = findColour(item.colour);
-      var swatch = el("span", "swatch swatch-mini");
-      swatch.style.setProperty("--swatch", colour ? colour.hex : "#ccc");
-      swatch.dataset.swatchIndex = String(
-        ROPE_COLORS.findIndex(function (c) {
-          return c.name === item.colour;
-        }),
-      );
-      swatch.setAttribute("aria-hidden", "true");
-      head.appendChild(swatch);
+      if (item.kind === "item") {
+        var thumb = el("span", "cart-item-thumb");
+        var image = itemImage(item);
+        if (image) {
+          var thumbImg = document.createElement("img");
+          thumbImg.src = image;
+          thumbImg.alt = "";
+          thumb.appendChild(thumbImg);
+        }
+        head.appendChild(thumb);
+      } else {
+        var colour = findColour(item.colour);
+        var swatch = el("span", "swatch swatch-mini");
+        swatch.style.setProperty("--swatch", colour ? colour.hex : "#ccc");
+        swatch.dataset.swatchIndex = String(
+          ROPE_COLORS.findIndex(function (c) {
+            return c.name === item.colour;
+          }),
+        );
+        swatch.setAttribute("aria-hidden", "true");
+        head.appendChild(swatch);
+      }
 
       var text = el("div", "cart-item-text");
       text.appendChild(el("span", "cart-item-name", product.name));
-      text.appendChild(el("span", "cart-item-meta", size.label + " · " + item.colour));
+      text.appendChild(el("span", "cart-item-meta", itemMeta(item)));
       head.appendChild(text);
       main.appendChild(head);
       line.appendChild(main);
@@ -981,7 +1411,9 @@
       qty.appendChild(value);
       qty.appendChild(plus);
       foot.appendChild(qty);
-      foot.appendChild(el("span", "cart-line-price", formatPrice(size.price * item.qty)));
+      foot.appendChild(
+        el("span", "cart-line-price", formatPrice(itemUnitPrice(item) * item.qty)),
+      );
       line.appendChild(foot);
 
       list.appendChild(line);
@@ -1087,9 +1519,8 @@
     var lines = ["Hi Gawang Likaw! I'd like to order:", ""];
 
     basket.forEach(function (item, index) {
-      var product = findProduct(item.productId);
-      var size = findSize(item.sizeId);
-      if (!product || !size) return;
+      var product = basketProduct(item);
+      if (!product) return;
       lines.push(
         index +
           1 +
@@ -1098,18 +1529,16 @@
           "× " +
           product.name +
           " — " +
-          size.label +
+          itemMeta(item) +
           " — " +
-          item.colour +
-          " — " +
-          formatPrice(size.price * item.qty),
+          formatPrice(itemUnitPrice(item) * item.qty),
       );
     });
 
     var hasLocation = Boolean(selectedProvince && selectedCity);
     var fee = shippingFee();
 
-    lines.push("", "Bracelets: " + formatPrice(basketTotal()));
+    lines.push("", "Items: " + formatPrice(basketTotal()));
     if (hasLocation) {
       lines.push(
         "Shipping to " + locationLabel() + ": " + (fee === 0 ? "Free" : formatPrice(fee)),
@@ -1117,7 +1546,7 @@
       lines.push("Total: " + formatPrice(grandTotal()));
     } else {
       lines.push("Shipping: to be confirmed (tell us your province and city).");
-      lines.push("Total (bracelets): " + formatPrice(basketTotal()));
+      lines.push("Total (items): " + formatPrice(basketTotal()));
     }
     lines.push("(No online checkout — send this summary to us on Instagram or Facebook to confirm.)");
     return lines.join("\n");
@@ -1273,9 +1702,8 @@
       y += 54;
 
       basket.forEach(function (item) {
-        var product = findProduct(item.productId);
-        var size = findSize(item.sizeId);
-        if (!product || !size) return;
+        var product = basketProduct(item);
+        if (!product) return;
 
         ctx.textAlign = "left";
         ctx.fillStyle = "#2b1119";
@@ -1285,13 +1713,13 @@
         ctx.textAlign = "right";
         ctx.fillStyle = "#4e020b";
         ctx.font = "26px Jost, Arial, sans-serif";
-        ctx.fillText(formatPrice(size.price * item.qty), width - 90, y);
+        ctx.fillText(formatPrice(itemUnitPrice(item) * item.qty), width - 90, y);
         y += 32;
 
         ctx.textAlign = "left";
         ctx.fillStyle = "#756162";
         ctx.font = "22px Jost, Arial, sans-serif";
-        ctx.fillText(size.label + " · " + item.colour, 90, y);
+        ctx.fillText(itemMeta(item), 90, y);
         y += 50;
       });
 
@@ -1471,7 +1899,7 @@
     if (add) {
       add.addEventListener("click", function () {
         if (!currentProduct) return;
-        addItem(currentProduct, dialogSizeID, dialogColour);
+        addBracelet(currentProduct, dialogColour);
         toast("Added to basket");
         closeProduct();
         openCart();
@@ -1594,16 +2022,72 @@
     }
   }
 
+  function setupCategoryNav() {
+    document.querySelectorAll("[data-category]").forEach(function (link) {
+      link.addEventListener("click", function () {
+        setCategory(link.dataset.category, true);
+      });
+    });
+
+    document.querySelectorAll("[data-category-link]").forEach(function (link) {
+      link.addEventListener("click", function () {
+        setCategory(link.dataset.categoryLink, false);
+      });
+    });
+
+    var drop = document.querySelector(".nav-drop");
+    var toggle = drop ? drop.querySelector("[data-drop-toggle]") : null;
+    if (toggle) {
+      toggle.addEventListener("click", function () {
+        var open = drop.classList.toggle("is-open");
+        toggle.setAttribute("aria-expanded", String(open));
+      });
+      document.addEventListener("click", function (event) {
+        if (drop && !drop.contains(event.target)) {
+          drop.classList.remove("is-open");
+          toggle.setAttribute("aria-expanded", "false");
+        }
+      });
+    }
+  }
+
+  function setupItemDialog() {
+    if (!itemDialog) return;
+    document.querySelectorAll("[data-close-item]").forEach(function (button) {
+      button.addEventListener("click", closeItem);
+    });
+    itemDialog.addEventListener("click", function (event) {
+      if (event.target === itemDialog) closeItem();
+    });
+    itemDialog.addEventListener("cancel", function (event) {
+      event.preventDefault();
+      closeItem();
+    });
+
+    var add = document.getElementById("item-add");
+    if (add) {
+      add.addEventListener("click", function () {
+        if (!currentItem) return;
+        addCatalogueItem(currentItem, currentVariantId);
+        toast("Added to basket");
+        closeItem();
+        openCart();
+      });
+    }
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     applyLogo();
     applySettings();
     setupHeroPhoto();
     renderColours();
-    renderGrid();
+    setCategory("bracelets", false);
     renderBasket();
     setupNavigation();
     setupSearch();
     setupDialog();
+    setupItemDialog();
+    setupCategoryNav();
     setupBasket();
   });
 })();

@@ -462,7 +462,7 @@
 
   var CATEGORY_INFO = {
     bracelets: {
-      title: "Pick your stone",
+      title: "Pick your stone to Macramé Bracelets",
       note:
         "Every bracelet is ₱119 in a 16 cm adjustable fit. Any crystal, any rope colour. " +
         "Knotted after you order, so no two are identical. Stone availability changes, so " +

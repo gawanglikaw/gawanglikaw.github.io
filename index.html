@@ -3,10 +3,10 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <title>Gawang Likaw — Macramé Bracelets & Natural Crystals</title>
+    <title>Gawang Likaw — Bracelets, Earrings &amp; Necklaces</title>
     <meta
       name="description"
-      content="Gawang Likaw makes macramé bracelets with natural crystal beads in the Philippines. Choose from 17 rope colours in a 16 cm adjustable fit, and order through Instagram or Facebook."
+      content="Gawang Likaw makes handcrafted macramé bracelets, wire-wrapped crystal earrings and pendant necklaces in the Philippines. Browse our pieces and order through Instagram or Facebook."
     />
     <link rel="icon" href="images/favicon.png" type="image/png" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -32,12 +32,20 @@
 
         <div class="header-actions">
           <nav class="site-nav" aria-label="Main">
-          <a href="#catalog">Crystals</a>
-          <a href="#colours">Rope colours</a>
-          <a href="#how-to-order">How to order</a>
-          <a href="#about">About</a>
-          <a class="nav-cta" data-link="instagram" href="#how-to-order">Message us</a>
-        </nav>
+            <div class="nav-drop">
+              <a href="#catalog" data-category-link="bracelets">Products</a>
+              <button class="nav-drop-arrow" type="button" data-drop-toggle aria-expanded="false" aria-label="Show product categories">▾</button>
+              <div class="dropdown-menu" data-dropdown>
+                <a href="#catalog" data-category="bracelets">Bracelets</a>
+                <a href="#catalog" data-category="earrings">Earrings</a>
+                <a href="#catalog" data-category="necklaces">Necklaces</a>
+              </div>
+            </div>
+            <a href="#colours">Rope colours</a>
+            <a href="#how-to-order">How to order</a>
+            <a href="#about">About</a>
+            <a class="nav-cta" data-link="instagram" href="#how-to-order">Message us</a>
+          </nav>
 
         <button class="cart-button" type="button" data-open-cart aria-label="Open basket">
           <svg width="19" height="19" viewBox="0 0 24 24" fill="none" aria-hidden="true">
@@ -55,7 +63,10 @@
         </div>
       </div>
       <div id="site-nav-mobile" class="wrap mobile-nav" hidden>
-        <a href="#catalog">Crystals</a>
+        <a href="#catalog" data-category-link="bracelets">Products</a>
+        <a class="mobile-sub" href="#catalog" data-category="bracelets">Bracelets</a>
+        <a class="mobile-sub" href="#catalog" data-category="earrings">Earrings</a>
+        <a class="mobile-sub" href="#catalog" data-category="necklaces">Necklaces</a>
         <a href="#colours">Rope colours</a>
         <a href="#how-to-order">How to order</a>
         <a href="#about">About</a>
@@ -67,13 +78,13 @@
       <section class="hero">
         <div class="wrap hero-inner">
           <div class="hero-text">
-            <p class="eyebrow">Macramé &amp; crystal · Philippines</p>
+            <p class="eyebrow">Handmade jewelry · Philippines</p>
             <h1>Knotted by hand,<br />worn for luck.</h1>
             <p class="hero-copy">
-              Hand-knotted macramé bracelets paired with natural crystals, made fresh after you order so every piece feels personal. Pick your stone, choose from <span data-colour-count>17</span> rope colors, and get a fit made for your wrist.
-            </p></p></p>
+              Hand-knotted macramé bracelets, wire-wrapped crystal earrings, and pendant necklaces — each piece made with intention and a natural stone chosen for it. Pick your stone, choose from <span data-colour-count>17</span> rope colors, and get a fit made for your wrist.
+            </p>
             <div class="hero-actions">
-              <a class="btn btn-primary" href="#catalog">Browse bracelets</a>
+              <a class="btn btn-primary" href="#catalog">Browse products</a>
               <a class="btn btn-ghost" href="#colours">See all the colours</a>
             </div>
             <ul class="hero-facts">
@@ -100,15 +111,21 @@
               <p class="eyebrow">The catalogue</p>
               <h2 id="catalog-title">Pick your stone</h2>
             </div>
-            <p class="section-note">
+            <p class="section-note" id="catalog-note">
               Every bracelet is ₱119 in a 16 cm adjustable fit. Any crystal, any rope colour.
               Knotted after you order, so no two are identical. Stone availability changes, so
               message us to check. Actual product photos, just enhanced for clarity.
             </p>
           </div>
 
+          <div class="category-tabs" id="category-tabs" role="group" aria-label="Product category">
+            <button class="category-tab" type="button" data-category="bracelets" aria-pressed="true">Bracelets</button>
+            <button class="category-tab" type="button" data-category="earrings" aria-pressed="false">Earrings</button>
+            <button class="category-tab" type="button" data-category="necklaces" aria-pressed="false">Necklaces</button>
+          </div>
+
           <div class="toolbar">
-            <p class="size-guide">
+            <p class="size-guide" id="catalog-price-guide">
               <span>16 cm adjustable <strong>₱119</strong></span>
             </p>
             <label class="search">
@@ -118,7 +135,7 @@
           </div>
 
           <p class="result-count" id="result-count" aria-live="polite"></p>
-          <p class="catalog-hint">
+          <p class="catalog-hint" id="catalog-hint">
             Tap any bracelet to see the combinations — pick your stone and rope colour.
           </p>
 
@@ -258,7 +275,9 @@
           </div>
         </div>
         <div class="footer-links">
-          <a href="#catalog">Crystals</a>
+          <a href="#catalog" data-category="bracelets">Bracelets</a>
+          <a href="#catalog" data-category="earrings">Earrings</a>
+          <a href="#catalog" data-category="necklaces">Necklaces</a>
           <a href="#colours">Rope colours</a>
           <a href="#how-to-order">How to order</a>
         </div>
@@ -309,6 +328,36 @@
       </div>
     </dialog>
 
+    <dialog id="item-dialog" class="product-dialog item-dialog" aria-labelledby="item-title">
+      <button class="dialog-close" type="button" data-close-item aria-label="Close">×</button>
+      <div class="dialog-body">
+        <div class="dialog-art item-art" id="item-art">
+          <img id="item-main-image" alt="" />
+        </div>
+        <div class="dialog-info item-info">
+          <p class="eyebrow" id="item-category"></p>
+          <h2 id="item-title"></h2>
+          <p class="dialog-price" id="item-price"></p>
+          <p class="item-code" id="item-code"></p>
+
+          <div id="item-options-wrap" hidden>
+            <p class="dialog-pick-label">
+              Choose a variation <span class="pick-value" id="item-option-name"></span>
+            </p>
+            <div class="item-options" id="item-options" role="group" aria-label="Choose variation"></div>
+          </div>
+
+          <div class="item-description" id="item-description"></div>
+
+          <ul class="dialog-details" id="item-details"></ul>
+          <div class="dialog-actions">
+            <button class="btn btn-primary" id="item-add" type="button">Add to basket</button>
+            <button class="btn btn-ghost" type="button" data-close-item>Keep browsing</button>
+          </div>
+        </div>
+      </div>
+    </dialog>
+
     <dialog id="copy-dialog" class="copy-dialog" aria-labelledby="copy-title">
       <button class="dialog-close" type="button" data-close-copy aria-label="Close">×</button>
       <div class="copy-body">
@@ -347,8 +396,8 @@
       <div class="cart-scroll">
         <ul class="cart-items" id="cart-items"></ul>
         <div class="cart-empty" id="cart-empty">
-          <p>Nothing here yet. Pick a stone to start.</p>
-          <button class="btn btn-ghost" type="button" data-close-cart>Browse crystals</button>
+          <p>Nothing here yet. Browse the catalogue to start.</p>
+          <button class="btn btn-ghost" type="button" data-close-cart>Browse products</button>
         </div>
       </div>
 
@@ -363,7 +412,7 @@
           </select>
         </div>
         <div class="cart-line">
-          <span>Bracelets</span>
+          <span>Items</span>
           <span id="cart-subtotal">₱0</span>
         </div>
         <div class="cart-line">
@@ -397,6 +446,7 @@
     <script src="js/locations.js"></script>
     <script src="js/rates.js"></script>
     <script src="js/products.js"></script>
+    <script src="js/catalogue.js"></script>
     <script src="js/app.js"></script>
   </body>
 </html>

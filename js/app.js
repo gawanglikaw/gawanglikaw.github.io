@@ -628,7 +628,10 @@
     card.type = "button";
     card.setAttribute("aria-label", "View " + product.name);
 
-    var art = el("div", "card-art");
+    var art = el(
+      "div",
+      "card-art is-portrait" + (product.category === "necklaces" ? " is-necklace" : ""),
+    );
     var firstImage = product.images.length ? product.images[0].local : "";
     if (firstImage) {
       var img = document.createElement("img");

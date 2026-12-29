@@ -471,12 +471,12 @@
     bracelets: {
       title: "Macramé Bracelets",
       note:
-        "Every bracelet is ₱119 in a 16 cm adjustable fit. Any crystal, any rope colour. " +
-        "Knotted after you order, so no two are identical. Stone availability changes, so " +
-        "message us to check. Actual product photos, just enhanced for clarity.",
+        "Every bracelet is 16 cm adjustable. Any crystal, any rope colour. Knotted after " +
+        "you order. Stone availability changes, so message us to check. Actual product " +
+        "photos, just enhanced for clarity.",
       search: "Search crystals…",
       hint: "Tap any bracelet to see the combinations — pick your stone and rope colour.",
-      guide: '<span>16 cm adjustable <strong>₱119</strong></span>',
+      guide: '<span>16 cm adjustable <strong>₱109</strong></span>',
     },
     earrings: {
       title: "Handmade earrings",
@@ -497,7 +497,7 @@
         "us if you would like to confirm availability.",
       search: "Search necklaces…",
       hint: "Tap a necklace to view its details and add it to your basket.",
-      guide: '<span>Pendant necklaces <strong>₱200–₱250</strong></span>',
+      guide: '<span>Pendant necklaces <strong>₱169–₱219</strong></span>',
     },
   };
 
@@ -517,6 +517,14 @@
     if (note) note.textContent = info.note;
     if (hint) hint.textContent = info.hint;
     if (guide) guide.innerHTML = info.guide;
+    // The result count and size guide are bracelet-tab-only helpers.
+    var countNode = document.getElementById("result-count");
+    if (countNode) countNode.style.display = category === "bracelets" ? "none" : "";
+    var guideNode = document.getElementById("catalog-price-guide");
+    if (guideNode) guideNode.style.display = category === "bracelets" ? "none" : "";
+    // The full rope set section belongs to the bracelet tab only.
+    var coloursSection = document.getElementById("colours");
+    if (coloursSection) coloursSection.style.display = category === "bracelets" ? "" : "none";
     if (search) {
       search.value = "";
       search.placeholder = info.search;
@@ -608,6 +616,16 @@
     var body = el("div", "card-body");
     body.appendChild(el("span", "card-cat", "Adjustable macramé"));
     body.appendChild(el("span", "card-name", product.name));
+
+    var braceletSize = findSize();
+    var priceRow = el("div", "card-price-row");
+    if (braceletSize.originalPrice && braceletSize.originalPrice > braceletSize.price) {
+      priceRow.appendChild(
+        el("s", "card-price-old", formatPrice(braceletSize.originalPrice)),
+      );
+    }
+    priceRow.appendChild(el("span", "card-price", formatPrice(braceletSize.price)));
+    body.appendChild(priceRow);
 
     var benefits = typeof CRYSTAL_BENEFITS !== "undefined" && CRYSTAL_BENEFITS[product.id];
     if (benefits) {
@@ -1107,7 +1125,15 @@
 
     document.getElementById("dialog-category").textContent = "Adjustable macramé";
     document.getElementById("dialog-title").textContent = product.name;
-    document.getElementById("dialog-price").textContent = formatPrice(findSize(dialogSizeID).price);
+    var dialogSize = findSize(dialogSizeID);
+    var dialogPrice = document.getElementById("dialog-price");
+    dialogPrice.innerHTML = "";
+    if (dialogSize.originalPrice && dialogSize.originalPrice > dialogSize.price) {
+      dialogPrice.appendChild(
+        el("s", "price-was", formatPrice(dialogSize.originalPrice)),
+      );
+    }
+    dialogPrice.appendChild(el("span", "", formatPrice(dialogSize.price)));
     document.getElementById("dialog-blurb").textContent = product.blurb;
     document.getElementById("dialog-colour-name").textContent = dialogColour;
     document.getElementById("dialog-stone-name").textContent =

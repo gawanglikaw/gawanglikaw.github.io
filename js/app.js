@@ -717,9 +717,11 @@
       priceRow.appendChild(el("span", "card-price", formatPrice(product.price)));
       body.appendChild(priceRow);
     }
-    var blurb = el("div", "card-blurb");
-    appendDetailLines(blurb, product.blurb, ["Packaging:", "Inclusions:"]);
-    body.appendChild(blurb);
+    if (!product.soldOut) {
+      var blurb = el("div", "card-blurb");
+      appendDetailLines(blurb, product.blurb, ["Packaging:", "Inclusions:"]);
+      body.appendChild(blurb);
+    }
     card.appendChild(body);
 
     card.addEventListener("click", function () {

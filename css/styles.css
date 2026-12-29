@@ -1965,8 +1965,16 @@ img {
 .category-tabs {
   display: flex;
   flex-wrap: wrap;
+  justify-content: center;
   gap: 0.5rem;
   margin-bottom: 1.25rem;
+  position: sticky;
+  top: 4.35rem;
+  z-index: 15;
+  background: rgba(251, 247, 240, 0.96);
+  backdrop-filter: blur(8px);
+  padding: 0.65rem 0;
+  border-bottom: 1px solid var(--line);
 }
 .category-tab {
   padding: 0.55rem 1.1rem;

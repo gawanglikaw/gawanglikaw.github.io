@@ -48,7 +48,7 @@ const SHOP = {
 
 /* One fixed size and one price for every bracelet. */
 const SIZES = [
-  { id: "adjustable", label: "16 cm adjustable", price: 119 },
+  { id: "adjustable", label: "16 cm adjustable", price: 109, originalPrice: 119 },
 ];
 
 /* Shipping: J&T from Biñan.

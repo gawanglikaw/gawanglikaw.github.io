@@ -1973,6 +1973,22 @@ img {
   font-size: 0.78rem;
   line-height: 1.45;
 }
+.card-blurb .detail-line {
+  margin: 0 0 0.15rem;
+}
+.card-blurb .detail-line:last-child {
+  margin-bottom: 0;
+}
+.detail-label {
+  color: var(--wine);
+  font-weight: 600;
+}
+.item-description .detail-line {
+  margin: 0 0 0.4rem;
+}
+.item-description .detail-line:last-child {
+  margin-bottom: 0;
+}
 .card-price {
   display: inline-block;
   margin-top: 0.25rem;

@@ -1974,11 +1974,25 @@ img {
   line-height: 1.45;
 }
 .card-price {
+  display: inline-block;
   margin-top: 0.25rem;
   color: var(--wine);
   font-family: "Marcellus", Georgia, serif;
   font-size: 1.02rem;
   letter-spacing: 0.02em;
+}
+.card-price-old {
+  display: inline-block;
+  margin-top: 0.25rem;
+  margin-right: 0.45rem;
+  color: var(--ink-soft);
+  font-size: 0.8rem;
+}
+.price-was {
+  margin-right: 0.55rem;
+  color: var(--ink-soft);
+  font-size: 0.72em;
+  font-weight: 400;
 }
 .cart-item-thumb {
   display: grid;

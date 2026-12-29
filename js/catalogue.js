@@ -10,7 +10,7 @@ var CATALOGUE = {
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 3.3cm; Width 1cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 3.3cm; Width 1cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/ana-earring-ae-01-1.webp",
@@ -38,7 +38,7 @@ var CATALOGUE = {
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 3.3cm; Width 1cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 3.3cm; Width 1cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/ana-earring-ae-01-7.webp",
@@ -66,7 +66,7 @@ var CATALOGUE = {
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 3.3cm; Width 1cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 3.3cm; Width 1cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/ana-earring-ae-01-2.webp",
@@ -94,7 +94,7 @@ var CATALOGUE = {
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 3.3cm; Width 1cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 3.3cm; Width 1cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/ana-earring-ae-01-3.webp",
@@ -122,7 +122,7 @@ var CATALOGUE = {
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 3.3cm; Width 1cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 3.3cm; Width 1cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/ana-earring-ae-01-4.webp",
@@ -150,7 +150,7 @@ var CATALOGUE = {
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 3.3cm; Width 1cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 3.3cm; Width 1cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/ana-earring-ae-01-5.webp",
@@ -178,7 +178,7 @@ var CATALOGUE = {
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 3.3cm; Width 1cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 3.3cm; Width 1cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/ana-earring-ae-01-6.webp",
@@ -206,7 +206,7 @@ var CATALOGUE = {
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 4.2cm; Width 1.2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 4.2cm; Width 1.2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/norma-earrings-nm-001-1.webp",
@@ -234,7 +234,7 @@ var CATALOGUE = {
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 4.2cm; Width 1.2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 4.2cm; Width 1.2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/norma-earrings-nm-001-2.webp",
@@ -262,7 +262,7 @@ var CATALOGUE = {
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 4.2cm; Width 1.2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 4.2cm; Width 1.2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/norma-earrings-nm-001-3.webp",
@@ -290,7 +290,7 @@ var CATALOGUE = {
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 4.2cm; Width 1.2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 4.2cm; Width 1.2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/norma-earrings-nm-001-4.webp",
@@ -318,7 +318,7 @@ var CATALOGUE = {
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/liezl-earrings-le-001-2.webp",
@@ -346,7 +346,7 @@ var CATALOGUE = {
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/liezl-earrings-le-001-9.webp",
@@ -374,7 +374,7 @@ var CATALOGUE = {
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/liezl-earrings-le-001-1.webp",
@@ -402,7 +402,7 @@ var CATALOGUE = {
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/liezl-earrings-le-001-4.webp",
@@ -430,7 +430,7 @@ var CATALOGUE = {
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/liezl-earrings-le-001-7.webp",
@@ -458,7 +458,7 @@ var CATALOGUE = {
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/liezl-earrings-le-001-8.webp",
@@ -486,7 +486,7 @@ var CATALOGUE = {
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/liezl-earrings-le-001-1.webp",
@@ -514,7 +514,7 @@ var CATALOGUE = {
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/liezl-earrings-le-001-5.webp",
@@ -542,7 +542,7 @@ var CATALOGUE = {
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/liezl-earrings-le-001-6.webp",
@@ -570,7 +570,7 @@ var CATALOGUE = {
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/liezl-earrings-le-001-3.webp",
@@ -598,7 +598,7 @@ var CATALOGUE = {
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/liezl-earrings-le-001-1.webp",
@@ -626,7 +626,7 @@ var CATALOGUE = {
                          "price":  249,
                          "originalPrice":  300,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 6.5cm; Width 2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 6.5cm; Width 2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/mila-earrings-me-001-2.webp",
@@ -654,7 +654,7 @@ var CATALOGUE = {
                          "price":  249,
                          "originalPrice":  300,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 6.5cm; Width 2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 6.5cm; Width 2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/mila-earrings-me-001-4.webp",
@@ -682,7 +682,7 @@ var CATALOGUE = {
                          "price":  249,
                          "originalPrice":  300,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 6.5cm; Width 2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 6.5cm; Width 2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/mila-earrings-me-001-3.webp",
@@ -710,7 +710,7 @@ var CATALOGUE = {
                          "price":  249,
                          "originalPrice":  300,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 6.5cm; Width 2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 6.5cm; Width 2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/mila-earrings-me-001-1.webp",
@@ -738,7 +738,7 @@ var CATALOGUE = {
                          "price":  299,
                          "originalPrice":  350,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural HQ Lavender Amethyst Teardrop Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 4cm; Width 1.1cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "",
+                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural HQ Lavender Amethyst Teardrop Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 4cm; Width 1.1cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
                          "images":  [
                                         {
                                             "local":  "images/catalog/yuki-earrings-ye-001-1.webp",

@@ -615,15 +615,17 @@
     body.appendChild(el("span", "card-cat", "Adjustable macramé"));
     body.appendChild(el("span", "card-name", product.name));
 
-    var braceletSize = findSize();
-    var priceRow = el("div", "card-price-row");
-    if (braceletSize.originalPrice && braceletSize.originalPrice > braceletSize.price) {
-      priceRow.appendChild(
-        el("s", "card-price-old", formatPrice(braceletSize.originalPrice)),
-      );
+    if (!product.soldOut) {
+      var braceletSize = findSize();
+      var priceRow = el("div", "card-price-row");
+      if (braceletSize.originalPrice && braceletSize.originalPrice > braceletSize.price) {
+        priceRow.appendChild(
+          el("s", "card-price-old", formatPrice(braceletSize.originalPrice)),
+        );
+      }
+      priceRow.appendChild(el("span", "card-price", formatPrice(braceletSize.price)));
+      body.appendChild(priceRow);
     }
-    priceRow.appendChild(el("span", "card-price", formatPrice(braceletSize.price)));
-    body.appendChild(priceRow);
 
     var benefits = typeof CRYSTAL_BENEFITS !== "undefined" && CRYSTAL_BENEFITS[product.id];
     if (benefits) {
@@ -705,14 +707,16 @@
     var body = el("div", "card-body");
     body.appendChild(el("span", "card-cat", capitalize(product.category)));
     body.appendChild(el("span", "card-name", product.name));
-    var priceRow = el("div", "card-price-row");
-    if (product.originalPrice && product.originalPrice > product.price) {
-      priceRow.appendChild(
-        el("s", "card-price-old", formatPrice(product.originalPrice)),
-      );
+    if (!product.soldOut) {
+      var priceRow = el("div", "card-price-row");
+      if (product.originalPrice && product.originalPrice > product.price) {
+        priceRow.appendChild(
+          el("s", "card-price-old", formatPrice(product.originalPrice)),
+        );
+      }
+      priceRow.appendChild(el("span", "card-price", formatPrice(product.price)));
+      body.appendChild(priceRow);
     }
-    priceRow.appendChild(el("span", "card-price", formatPrice(product.price)));
-    body.appendChild(priceRow);
     var blurb = el("div", "card-blurb");
     appendDetailLines(blurb, product.blurb, ["Packaging:", "Inclusions:"]);
     body.appendChild(blurb);

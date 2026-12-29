@@ -1989,18 +1989,20 @@ img {
 .item-description .detail-line:last-child {
   margin-bottom: 0;
 }
-.card-price {
-  display: inline-block;
+.card-price-row {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 0.45rem;
   margin-top: 0.25rem;
+}
+.card-price {
   color: var(--wine);
   font-family: "Marcellus", Georgia, serif;
   font-size: 1.02rem;
   letter-spacing: 0.02em;
 }
 .card-price-old {
-  display: inline-block;
-  margin-top: 0.25rem;
-  margin-right: 0.45rem;
   color: var(--ink-soft);
   font-size: 0.8rem;
 }

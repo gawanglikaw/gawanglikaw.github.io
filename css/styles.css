@@ -705,6 +705,24 @@ img {
   height: 1px;
   background: var(--line);
 }
+.soldout-grid {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1rem;
+}
+.soldout-grid .card-art {
+  aspect-ratio: 1 / 1;
+}
+.soldout-grid .card-body {
+  padding: 0.75rem 0.8rem 0.9rem;
+}
+.soldout-grid .card-name {
+  font-size: 0.95rem;
+}
+.soldout-grid .card-benefits {
+  display: none;
+}
 
 .card-body {
   display: flex;

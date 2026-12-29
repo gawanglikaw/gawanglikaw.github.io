@@ -631,7 +631,7 @@
     return card;
   }
 
-  function appendDetailLines(host, text) {
+  function appendDetailLines(host, text, skip) {
     String(text || "")
       .split(/\r?\n/)
       .map(function (line) {
@@ -639,6 +639,13 @@
       })
       .filter(Boolean)
       .forEach(function (line) {
+        if (
+          skip &&
+          skip.some(function (prefix) {
+            return line.indexOf(prefix) === 0;
+          })
+        )
+          return;
         var p = el("p", "detail-line");
         var colon = line.indexOf(":");
         if (colon > 0 && colon < 40) {
@@ -682,14 +689,16 @@
     var body = el("div", "card-body");
     body.appendChild(el("span", "card-cat", capitalize(product.category)));
     body.appendChild(el("span", "card-name", product.name));
+    var priceRow = el("div", "card-price-row");
     if (product.originalPrice && product.originalPrice > product.price) {
-      body.appendChild(
+      priceRow.appendChild(
         el("s", "card-price-old", formatPrice(product.originalPrice)),
       );
     }
-    body.appendChild(el("span", "card-price", formatPrice(product.price)));
+    priceRow.appendChild(el("span", "card-price", formatPrice(product.price)));
+    body.appendChild(priceRow);
     var blurb = el("div", "card-blurb");
-    appendDetailLines(blurb, product.blurb);
+    appendDetailLines(blurb, product.blurb, ["Packaging:", "Inclusions:"]);
     body.appendChild(blurb);
     card.appendChild(body);
 

@@ -476,7 +476,7 @@
         "photos, just enhanced for clarity.",
       search: "Search crystals…",
       hint: "Tap any bracelet to see the combinations — pick your stone and rope colour.",
-      guide: '<span>16 cm adjustable ₱119 <strong>₱99</strong></span>',
+      guide: '<span>16 cm adjustable <strong>₱99</strong></span>',
     },
     earrings: {
       title: "Handmade earrings",

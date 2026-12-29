@@ -5,7 +5,7 @@ Open `index.html` in a browser and it works.
 
 **Products:** three categories under the **Products** nav dropdown (hover on desktop):
 - **Bracelets** — macramé with natural crystal beads: 32 crystals, 17 rope colours, ₱119 each (16 cm adjustable, 0.8 mm Chinese knotting cord).
-- **Earrings** — 5 handmade wire-wrapped crystal earring designs (₱230–₱350), with crystal and metal variations.
+- **Earrings** — 30 individual handmade wire-wrapped crystal earring variations (₱199–₱299), split per crystal and metal finish.
 - **Necklaces** — 12 handcrafted crystal pendant necklaces (₱200–₱250).
 
 Earrings and necklaces were exported from the old Supabase catalogue and now live

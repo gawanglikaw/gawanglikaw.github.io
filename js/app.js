@@ -481,9 +481,10 @@
     earrings: {
       title: "Handmade earrings",
       note:
-        "Wire-wrapped natural crystal earrings, finished with tarnish-resistant stainless steel " +
-        "or gold-plated wire. Each pair comes in a gift box with a free mini polishing cloth. " +
-        "Select your stone variation when you tap a pair.",
+        "Handmade Wire-Wrapped Crystal Earrings Add a touch of handcrafted elegance to your " +
+        "everyday style. Each pair is carefully made using natural crystal beads framed by " +
+        "detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat " +
+        "for yourself or a gift for someone special.",
       search: "Search earrings…",
       hint: "Tap a pair to choose its crystal and metal finish, then add it to your basket.",
       guide: '<span>Wire-wrapped earrings <strong>₱199–₱299</strong></span>',

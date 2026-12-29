@@ -90,6 +90,13 @@
           var qty = Math.max(1, Math.min(99, parseInt(item.qty, 10) || 1));
           if (item.kind === "item") {
             var catalogueProduct = findCatalogueProduct(item.productId);
+            if (!catalogueProduct && item.variantId) {
+              catalogueProduct = CATALOGUE.products.filter(function (p) {
+                return (p.variants || []).some(function (v) {
+                  return v.id === item.variantId;
+                });
+              })[0] || null;
+            }
             if (!catalogueProduct) return null;
             var hasVariant = catalogueProduct.variants.some(function (v) {
               return v.id === item.variantId;
@@ -479,7 +486,7 @@
         "Select your stone variation when you tap a pair.",
       search: "Search earrings…",
       hint: "Tap a pair to choose its crystal and metal finish, then add it to your basket.",
-      guide: '<span>Wire-wrapped earrings <strong>₱230–₱350</strong></span>',
+      guide: '<span>Wire-wrapped earrings <strong>₱199–₱299</strong></span>',
     },
     necklaces: {
       title: "Crystal pendant necklaces",
@@ -652,6 +659,11 @@
     var body = el("div", "card-body");
     body.appendChild(el("span", "card-cat", capitalize(product.category)));
     body.appendChild(el("span", "card-name", product.name));
+    if (product.originalPrice && product.originalPrice > product.price) {
+      body.appendChild(
+        el("s", "card-price-old", formatPrice(product.originalPrice)),
+      );
+    }
     body.appendChild(el("span", "card-price", formatPrice(product.price)));
     body.appendChild(el("p", "card-blurb", product.blurb));
     card.appendChild(body);
@@ -1231,7 +1243,14 @@
     document.getElementById("item-category").textContent =
       product.category === "earrings" ? "Handmade earrings" : "Pendant necklace";
     document.getElementById("item-title").textContent = product.name;
-    document.getElementById("item-price").textContent = formatPrice(product.price);
+    var itemPrice = document.getElementById("item-price");
+    itemPrice.innerHTML = "";
+    if (product.originalPrice && product.originalPrice > product.price) {
+      itemPrice.appendChild(
+        el("s", "price-was", formatPrice(product.originalPrice)),
+      );
+    }
+    itemPrice.appendChild(el("span", "", formatPrice(product.price)));
     document.getElementById("item-code").textContent = product.design_code || "";
     document.getElementById("item-option-name").textContent = first
       ? itemOptionLabel(first)

@@ -4,9 +4,9 @@ Plain HTML, CSS and JavaScript. No build step, no npm install, no database.
 Open `index.html` in a browser and it works.
 
 **Products:** three categories under the **Products** nav dropdown (hover on desktop):
-- **Bracelets** — macramé with natural crystal beads: 32 crystals, 17 rope colours, ₱119 each (16 cm adjustable, 0.8 mm Chinese knotting cord).
+- **Bracelets** — macramé with natural crystal beads: 32 crystals, 17 rope colours, ₱109 each (16 cm adjustable, 0.8 mm Chinese knotting cord).
 - **Earrings** — 30 individual handmade wire-wrapped crystal earring variations (₱199–₱299), split per crystal and metal finish.
-- **Necklaces** — 12 handcrafted crystal pendant necklaces (₱200–₱250).
+- **Necklaces** — 12 handcrafted crystal pendant necklaces (₱169–₱219).
 
 Earrings and necklaces were exported from the old Supabase catalogue and now live
 as static data, so the site needs no database.
@@ -106,7 +106,7 @@ Open `js/products.js`.
 ```
 
 4. **Size and price** — the `SIZES` list has one fixed entry
-   `{ id, label, price }` (16 cm adjustable, ₱119). Change its price to update
+   `{ id, label, price, originalPrice }` (16 cm adjustable, ₱109; the old ₱119 is shown struck through). Change its price to update
    every card, the popup and the basket; products do not store a price.
 5. **Sold out / restocking** — add `soldOut: true` to a product and it moves to
    the "Restocking soon" group at the bottom of the catalog, gets a "Sold out"

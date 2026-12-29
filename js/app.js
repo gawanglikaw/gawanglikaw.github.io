@@ -476,7 +476,7 @@
         "photos, just enhanced for clarity.",
       search: "Search crystals…",
       hint: "Tap any bracelet to see the combinations — pick your stone and rope colour.",
-      guide: '<span>16 cm adjustable <strong>₱109</strong></span>',
+      guide: '<span>16 cm adjustable <s>₱119</s> ₱99</span>',
     },
     earrings: {
       title: "Handmade earrings",
@@ -517,11 +517,9 @@
     if (note) note.textContent = info.note;
     if (hint) hint.textContent = info.hint;
     if (guide) guide.innerHTML = info.guide;
-    // The result count and size guide are bracelet-tab-only helpers.
+    // The result count is a bracelet-tab-only helper.
     var countNode = document.getElementById("result-count");
     if (countNode) countNode.style.display = category === "bracelets" ? "none" : "";
-    var guideNode = document.getElementById("catalog-price-guide");
-    if (guideNode) guideNode.style.display = category === "bracelets" ? "none" : "";
     // The full rope set section belongs to the bracelet tab only.
     var coloursSection = document.getElementById("colours");
     if (coloursSection) coloursSection.style.display = category === "bracelets" ? "" : "none";

@@ -631,6 +631,28 @@
     return card;
   }
 
+  function appendDetailLines(host, text) {
+    String(text || "")
+      .split(/\r?\n/)
+      .map(function (line) {
+        return line.trim();
+      })
+      .filter(Boolean)
+      .forEach(function (line) {
+        var p = el("p", "detail-line");
+        var colon = line.indexOf(":");
+        if (colon > 0 && colon < 40) {
+          var label = line.slice(0, colon + 1);
+          var value = line.slice(colon + 1).trim();
+          p.appendChild(el("strong", "detail-label", label));
+          if (value) p.appendChild(document.createTextNode(" " + value));
+        } else {
+          p.textContent = line;
+        }
+        host.appendChild(p);
+      });
+  }
+
   function renderCatalogueCard(product) {
     var card = el("button", "card" + (product.soldOut ? " is-soldout" : ""));
     card.type = "button";
@@ -666,7 +688,9 @@
       );
     }
     body.appendChild(el("span", "card-price", formatPrice(product.price)));
-    body.appendChild(el("p", "card-blurb", product.blurb));
+    var blurb = el("div", "card-blurb");
+    appendDetailLines(blurb, product.blurb);
+    body.appendChild(blurb);
     card.appendChild(body);
 
     card.addEventListener("click", function () {
@@ -1259,15 +1283,19 @@
 
     var desc = document.getElementById("item-description");
     desc.innerHTML = "";
-    String(product.description || "")
-      .split(/\n{2,}/)
-      .map(function (part) {
-        return part.trim();
-      })
-      .filter(Boolean)
-      .forEach(function (paragraph) {
-        desc.appendChild(el("p", "", paragraph));
-      });
+    if (product.category === "earrings" && /Product Details:/.test(product.description || "")) {
+      appendDetailLines(desc, product.description);
+    } else {
+      String(product.description || "")
+        .split(/\n{2,}/)
+        .map(function (part) {
+          return part.trim();
+        })
+        .filter(Boolean)
+        .forEach(function (paragraph) {
+          desc.appendChild(el("p", "", paragraph));
+        });
+    }
 
     renderItemOptions();
     renderItemImage();

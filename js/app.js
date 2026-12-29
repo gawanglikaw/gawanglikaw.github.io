@@ -520,7 +520,7 @@
     // The result count is a bracelet-tab-only helper.
     var countNode = document.getElementById("result-count");
     if (countNode) countNode.style.display = category === "bracelets" ? "none" : "";
-    // The full rope set section belongs to the bracelet tab only.
+    // The full rope set section belongs to the bracelet tab only (placed inside grid by renderGrid).
     var coloursSection = document.getElementById("colours");
     if (coloursSection) coloursSection.style.display = category === "bracelets" ? "" : "none";
     if (search) {
@@ -730,18 +730,38 @@
     var count = document.getElementById("result-count");
     if (!grid) return;
 
+    // Preserve the colours section if it was moved into the grid.
+    var coloursSection = document.getElementById("colours");
+    if (coloursSection && coloursSection.parentNode === grid) {
+      grid.parentNode.insertBefore(coloursSection, grid.nextSibling);
+      coloursSection.style.display = "none";
+      coloursSection.classList.remove("in-grid");
+    }
+
     grid.innerHTML = "";
 
     if (activeCategory === "bracelets") {
       var list = visibleProducts();
       var dividerShown = false;
+      var coloursSection = document.getElementById("colours");
       list.forEach(function (product) {
         if (product.soldOut && !dividerShown) {
+          if (coloursSection) {
+            coloursSection.style.display = "";
+            coloursSection.classList.add("in-grid");
+            grid.appendChild(coloursSection);
+          }
           grid.appendChild(el("p", "grid-divider", "Restocking soon"));
           dividerShown = true;
         }
         grid.appendChild(renderCard(product));
       });
+      // If there were no sold-out items, still show colours at the end.
+      if (!dividerShown && coloursSection) {
+        coloursSection.style.display = "";
+        coloursSection.classList.add("in-grid");
+        grid.appendChild(coloursSection);
+      }
 
       if (empty) empty.hidden = list.length > 0;
       if (count) {

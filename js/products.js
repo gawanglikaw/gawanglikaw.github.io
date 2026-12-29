@@ -33,7 +33,7 @@ const SHOP = {
   // Hero photo. Save a wide photo (1600 × 900 or larger) as images/hero.jpg,
   // then set the path here. It fades into the wine background on the right
   // side of the hero. Leave "" to show the logo plate instead.
-  heroImage: "images/hero.jpg",
+  heroImage: "images/new_hero.png",
   heroImagePosition: "center",
 
   // Sprite sheet of real cord crops (6 × 3) used inside the colour

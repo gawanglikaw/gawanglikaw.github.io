@@ -744,6 +744,7 @@
       var list = visibleProducts();
       var dividerShown = false;
       var coloursSection = document.getElementById("colours");
+      var soldOutGrid = null;
       list.forEach(function (product) {
         if (product.soldOut && !dividerShown) {
           if (coloursSection) {
@@ -753,8 +754,14 @@
           }
           grid.appendChild(el("p", "grid-divider", "Restocking soon"));
           dividerShown = true;
+          soldOutGrid = el("div", "soldout-grid");
+          grid.appendChild(soldOutGrid);
         }
-        grid.appendChild(renderCard(product));
+        if (product.soldOut && soldOutGrid) {
+          soldOutGrid.appendChild(renderCard(product));
+        } else {
+          grid.appendChild(renderCard(product));
+        }
       });
       // If there were no sold-out items, still show colours at the end.
       if (!dividerShown && coloursSection) {
@@ -798,12 +805,19 @@
     });
 
     var divider = false;
+    var soldOutGrid = null;
     items.forEach(function (product) {
       if (product.soldOut && !divider) {
         grid.appendChild(el("p", "grid-divider", "Sold out"));
         divider = true;
+        soldOutGrid = el("div", "soldout-grid");
+        grid.appendChild(soldOutGrid);
       }
-      grid.appendChild(renderCatalogueCard(product));
+      if (product.soldOut && soldOutGrid) {
+        soldOutGrid.appendChild(renderCatalogueCard(product));
+      } else {
+        grid.appendChild(renderCatalogueCard(product));
+      }
     });
 
     if (empty) empty.hidden = items.length > 0;

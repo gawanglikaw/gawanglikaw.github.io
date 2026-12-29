@@ -51,11 +51,11 @@ var CATALOGUE = {
                                               "id":  "995e9b0e-84c9-4254-af4e-d87767248dc6",
                                               "crystal":  "Selenite",
                                               "material":  "Gold Plated",
-                                              "stock":  1,
+                                              "stock":  0,
                                               "image":  "images/catalog/ana-earring-ae-01-7.webp"
                                           }
                                       ],
-                         "soldOut":  false
+                         "soldOut":  true
                      },
                      {
                          "id":  "earr-003",
@@ -107,46 +107,18 @@ var CATALOGUE = {
                                               "id":  "c3120b92-d738-4ee9-b067-5ec61ba8f6a4",
                                               "crystal":  "Moonstone",
                                               "material":  "Stainless Steel",
-                                              "stock":  1,
-                                              "image":  "images/catalog/ana-earring-ae-01-3.webp"
-                                          }
-                                      ],
-                         "soldOut":  false
-                     },
-                     {
-                         "id":  "earr-005",
-                         "name":  "Ana Earrings — Red Carnelian / Gold Plated",
-                         "slug":  "ana-earring-ae-01-5",
-                         "category":  "earrings",
-                         "design_code":  "AE-005",
-                         "price":  199,
-                         "originalPrice":  230,
-                         "description":  "Handmade Wire-Wrapped Crystal Earrings\nAdd a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat for yourself or a gift for someone special.\n\nProduct Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 3.3cm; Width 1cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "Handmade Wire-Wrapped Crystal Earrings Add a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfort...",
-                         "images":  [
-                                        {
-                                            "local":  "images/catalog/ana-earring-ae-01-1.webp",
-                                            "variant_id":  "c4d6f898-044d-4bac-9a56-2e50b800fd04",
-                                            "alt":  "Ana Earrings - Red Carnelian / Gold Plated"
-                                        }
-                                    ],
-                         "variants":  [
-                                          {
-                                              "id":  "c4d6f898-044d-4bac-9a56-2e50b800fd04",
-                                              "crystal":  "Red Carnelian",
-                                              "material":  "Gold Plated",
                                               "stock":  0,
-                                              "image":  "images/catalog/ana-earring-ae-01-1.webp"
+                                              "image":  "images/catalog/ana-earring-ae-01-3.webp"
                                           }
                                       ],
                          "soldOut":  true
                      },
                      {
-                         "id":  "earr-006",
+                         "id":  "earr-005",
                          "name":  "Ana Earrings — Black Moonstone / Stainless Steel",
-                         "slug":  "ana-earring-ae-01-6",
+                         "slug":  "ana-earring-ae-01-5",
                          "category":  "earrings",
-                         "design_code":  "AE-006",
+                         "design_code":  "AE-005",
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Handmade Wire-Wrapped Crystal Earrings\nAdd a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat for yourself or a gift for someone special.\n\nProduct Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 3.3cm; Width 1cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -163,46 +135,18 @@ var CATALOGUE = {
                                               "id":  "d6ad2cbd-dbf2-4342-beac-e097f8a04bad",
                                               "crystal":  "Black Moonstone",
                                               "material":  "Stainless Steel",
-                                              "stock":  1,
-                                              "image":  "images/catalog/ana-earring-ae-01-4.webp"
-                                          }
-                                      ],
-                         "soldOut":  false
-                     },
-                     {
-                         "id":  "earr-007",
-                         "name":  "Ana Earrings — Red Carnelian / Stainless Steel",
-                         "slug":  "ana-earring-ae-01-7",
-                         "category":  "earrings",
-                         "design_code":  "AE-007",
-                         "price":  199,
-                         "originalPrice":  230,
-                         "description":  "Handmade Wire-Wrapped Crystal Earrings\nAdd a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat for yourself or a gift for someone special.\n\nProduct Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 3.3cm; Width 1cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "Handmade Wire-Wrapped Crystal Earrings Add a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfort...",
-                         "images":  [
-                                        {
-                                            "local":  "images/catalog/ana-earring-ae-01-1.webp",
-                                            "variant_id":  "db318674-ddfe-4cfd-8d66-74b697854002",
-                                            "alt":  "Ana Earrings - Red Carnelian / Stainless Steel"
-                                        }
-                                    ],
-                         "variants":  [
-                                          {
-                                              "id":  "db318674-ddfe-4cfd-8d66-74b697854002",
-                                              "crystal":  "Red Carnelian",
-                                              "material":  "Stainless Steel",
                                               "stock":  0,
-                                              "image":  "images/catalog/ana-earring-ae-01-1.webp"
+                                              "image":  "images/catalog/ana-earring-ae-01-4.webp"
                                           }
                                       ],
                          "soldOut":  true
                      },
                      {
-                         "id":  "earr-008",
+                         "id":  "earr-006",
                          "name":  "Ana Earrings — Tiger\u0027s Eye / Gold Plated",
-                         "slug":  "ana-earring-ae-01-8",
+                         "slug":  "ana-earring-ae-01-6",
                          "category":  "earrings",
-                         "design_code":  "AE-008",
+                         "design_code":  "AE-006",
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Handmade Wire-Wrapped Crystal Earrings\nAdd a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat for yourself or a gift for someone special.\n\nProduct Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 3.3cm; Width 1cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -219,18 +163,18 @@ var CATALOGUE = {
                                               "id":  "e0d1b508-609b-4f87-9c44-b8318251dfc7",
                                               "crystal":  "Tiger\u0027s Eye",
                                               "material":  "Gold Plated",
-                                              "stock":  1,
+                                              "stock":  0,
                                               "image":  "images/catalog/ana-earring-ae-01-5.webp"
                                           }
                                       ],
-                         "soldOut":  false
+                         "soldOut":  true
                      },
                      {
-                         "id":  "earr-009",
+                         "id":  "earr-007",
                          "name":  "Ana Earrings — Amethyst / Stainless Steel",
-                         "slug":  "ana-earring-ae-01-9",
+                         "slug":  "ana-earring-ae-01-7",
                          "category":  "earrings",
-                         "design_code":  "AE-009",
+                         "design_code":  "AE-007",
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Handmade Wire-Wrapped Crystal Earrings\nAdd a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat for yourself or a gift for someone special.\n\nProduct Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 3.3cm; Width 1cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -247,46 +191,18 @@ var CATALOGUE = {
                                               "id":  "ea5f58d9-f698-414b-a64d-276adef94095",
                                               "crystal":  "Amethyst",
                                               "material":  "Stainless Steel",
-                                              "stock":  1,
+                                              "stock":  0,
                                               "image":  "images/catalog/ana-earring-ae-01-6.webp"
                                           }
                                       ],
-                         "soldOut":  false
+                         "soldOut":  true
                      },
                      {
-                         "id":  "earr-010",
-                         "name":  "Ana Earrings — Blue Lace Agate / Gold Plated",
-                         "slug":  "ana-earring-ae-01-10",
-                         "category":  "earrings",
-                         "design_code":  "AE-010",
-                         "price":  199,
-                         "originalPrice":  230,
-                         "description":  "Handmade Wire-Wrapped Crystal Earrings\nAdd a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat for yourself or a gift for someone special.\n\nProduct Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 3.3cm; Width 1cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "Handmade Wire-Wrapped Crystal Earrings Add a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfort...",
-                         "images":  [
-                                        {
-                                            "local":  "images/catalog/ana-earring-ae-01-1.webp",
-                                            "variant_id":  "ec555ce2-87e8-4e51-afbe-2a0704c4e8a8",
-                                            "alt":  "Ana Earrings - Blue Lace Agate / Gold Plated"
-                                        }
-                                    ],
-                         "variants":  [
-                                          {
-                                              "id":  "ec555ce2-87e8-4e51-afbe-2a0704c4e8a8",
-                                              "crystal":  "Blue Lace Agate",
-                                              "material":  "Gold Plated",
-                                              "stock":  1,
-                                              "image":  "images/catalog/ana-earring-ae-01-1.webp"
-                                          }
-                                      ],
-                         "soldOut":  false
-                     },
-                     {
-                         "id":  "earr-011",
+                         "id":  "earr-008",
                          "name":  "Norma Earrings — Tiger\u0027s Eye / Gold Plated",
-                         "slug":  "norma-earrings-nm-001-11",
+                         "slug":  "norma-earrings-nm-001-8",
                          "category":  "earrings",
-                         "design_code":  "AE-011",
+                         "design_code":  "AE-008",
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Handmade Wire-Wrapped Crystal Earrings\nAdd a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat for yourself or a gift for someone special.\n\nProduct Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 4.2cm; Width 1.2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -310,11 +226,11 @@ var CATALOGUE = {
                          "soldOut":  false
                      },
                      {
-                         "id":  "earr-012",
+                         "id":  "earr-009",
                          "name":  "Norma Earrings — Red Carnelian / Gold Plated",
-                         "slug":  "norma-earrings-nm-001-12",
+                         "slug":  "norma-earrings-nm-001-9",
                          "category":  "earrings",
-                         "design_code":  "AE-012",
+                         "design_code":  "AE-009",
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Handmade Wire-Wrapped Crystal Earrings\nAdd a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat for yourself or a gift for someone special.\n\nProduct Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 4.2cm; Width 1.2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -331,18 +247,18 @@ var CATALOGUE = {
                                               "id":  "7443f503-c7ed-4c7c-956d-ef932e4005d7",
                                               "crystal":  "Red Carnelian",
                                               "material":  "Gold Plated",
-                                              "stock":  1,
+                                              "stock":  0,
                                               "image":  "images/catalog/norma-earrings-nm-001-2.webp"
                                           }
                                       ],
-                         "soldOut":  false
+                         "soldOut":  true
                      },
                      {
-                         "id":  "earr-013",
+                         "id":  "earr-010",
                          "name":  "Norma Earrings — Peach Sandstone / Gold Plated",
-                         "slug":  "norma-earrings-nm-001-13",
+                         "slug":  "norma-earrings-nm-001-10",
                          "category":  "earrings",
-                         "design_code":  "AE-013",
+                         "design_code":  "AE-010",
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Handmade Wire-Wrapped Crystal Earrings\nAdd a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat for yourself or a gift for someone special.\n\nProduct Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 4.2cm; Width 1.2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -359,18 +275,18 @@ var CATALOGUE = {
                                               "id":  "7b896053-fa62-4e0c-b3e4-95982ae7d203",
                                               "crystal":  "Peach Sandstone",
                                               "material":  "Gold Plated",
-                                              "stock":  1,
+                                              "stock":  0,
                                               "image":  "images/catalog/norma-earrings-nm-001-3.webp"
                                           }
                                       ],
-                         "soldOut":  false
+                         "soldOut":  true
                      },
                      {
-                         "id":  "earr-014",
+                         "id":  "earr-011",
                          "name":  "Norma Earrings — Rose Quartz / Gold Plated",
-                         "slug":  "norma-earrings-nm-001-14",
+                         "slug":  "norma-earrings-nm-001-11",
                          "category":  "earrings",
-                         "design_code":  "AE-014",
+                         "design_code":  "AE-011",
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Handmade Wire-Wrapped Crystal Earrings\nAdd a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat for yourself or a gift for someone special.\n\nProduct Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 4.2cm; Width 1.2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -394,11 +310,11 @@ var CATALOGUE = {
                          "soldOut":  false
                      },
                      {
-                         "id":  "earr-015",
+                         "id":  "earr-012",
                          "name":  "Liezl Earrings — Green Aventurine / Stainless Steel",
-                         "slug":  "liezl-earrings-le-001-15",
+                         "slug":  "liezl-earrings-le-001-12",
                          "category":  "earrings",
-                         "design_code":  "AE-015",
+                         "design_code":  "AE-012",
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Handmade Wire-Wrapped Crystal Earrings\nAdd a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat for yourself or a gift for someone special.\n\nProduct Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -422,11 +338,11 @@ var CATALOGUE = {
                          "soldOut":  false
                      },
                      {
-                         "id":  "earr-016",
+                         "id":  "earr-013",
                          "name":  "Liezl Earrings — Rose Quartz / Gold Plated",
-                         "slug":  "liezl-earrings-le-001-16",
+                         "slug":  "liezl-earrings-le-001-13",
                          "category":  "earrings",
-                         "design_code":  "AE-016",
+                         "design_code":  "AE-013",
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Handmade Wire-Wrapped Crystal Earrings\nAdd a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat for yourself or a gift for someone special.\n\nProduct Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -450,11 +366,11 @@ var CATALOGUE = {
                          "soldOut":  false
                      },
                      {
-                         "id":  "earr-017",
+                         "id":  "earr-014",
                          "name":  "Liezl Earrings — Blue Lace Agate / Gold Plated",
-                         "slug":  "liezl-earrings-le-001-17",
+                         "slug":  "liezl-earrings-le-001-14",
                          "category":  "earrings",
-                         "design_code":  "AE-017",
+                         "design_code":  "AE-014",
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Handmade Wire-Wrapped Crystal Earrings\nAdd a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat for yourself or a gift for someone special.\n\nProduct Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -478,11 +394,11 @@ var CATALOGUE = {
                          "soldOut":  false
                      },
                      {
-                         "id":  "earr-018",
+                         "id":  "earr-015",
                          "name":  "Liezl Earrings — Orange Carnelian / Gold Plated",
-                         "slug":  "liezl-earrings-le-001-18",
+                         "slug":  "liezl-earrings-le-001-15",
                          "category":  "earrings",
-                         "design_code":  "AE-018",
+                         "design_code":  "AE-015",
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Handmade Wire-Wrapped Crystal Earrings\nAdd a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat for yourself or a gift for someone special.\n\nProduct Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -506,11 +422,11 @@ var CATALOGUE = {
                          "soldOut":  false
                      },
                      {
-                         "id":  "earr-019",
+                         "id":  "earr-016",
                          "name":  "Liezl Earrings — Tiger\u0027s Eye / Gold Plated",
-                         "slug":  "liezl-earrings-le-001-19",
+                         "slug":  "liezl-earrings-le-001-16",
                          "category":  "earrings",
-                         "design_code":  "AE-019",
+                         "design_code":  "AE-016",
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Handmade Wire-Wrapped Crystal Earrings\nAdd a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat for yourself or a gift for someone special.\n\nProduct Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -534,11 +450,11 @@ var CATALOGUE = {
                          "soldOut":  false
                      },
                      {
-                         "id":  "earr-020",
+                         "id":  "earr-017",
                          "name":  "Liezl Earrings — Rhodonite / Gold Plated",
-                         "slug":  "liezl-earrings-le-001-20",
+                         "slug":  "liezl-earrings-le-001-17",
                          "category":  "earrings",
-                         "design_code":  "AE-020",
+                         "design_code":  "AE-017",
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Handmade Wire-Wrapped Crystal Earrings\nAdd a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat for yourself or a gift for someone special.\n\nProduct Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -562,11 +478,11 @@ var CATALOGUE = {
                          "soldOut":  false
                      },
                      {
-                         "id":  "earr-021",
+                         "id":  "earr-018",
                          "name":  "Liezl Earrings — Selenite / Gold Plated",
-                         "slug":  "liezl-earrings-le-001-21",
+                         "slug":  "liezl-earrings-le-001-18",
                          "category":  "earrings",
-                         "design_code":  "AE-021",
+                         "design_code":  "AE-018",
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Handmade Wire-Wrapped Crystal Earrings\nAdd a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat for yourself or a gift for someone special.\n\nProduct Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -590,11 +506,11 @@ var CATALOGUE = {
                          "soldOut":  false
                      },
                      {
-                         "id":  "earr-022",
+                         "id":  "earr-019",
                          "name":  "Liezl Earrings — Red Carnelian / Gold Plated",
-                         "slug":  "liezl-earrings-le-001-22",
+                         "slug":  "liezl-earrings-le-001-19",
                          "category":  "earrings",
-                         "design_code":  "AE-022",
+                         "design_code":  "AE-019",
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Handmade Wire-Wrapped Crystal Earrings\nAdd a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat for yourself or a gift for someone special.\n\nProduct Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -618,11 +534,11 @@ var CATALOGUE = {
                          "soldOut":  false
                      },
                      {
-                         "id":  "earr-023",
+                         "id":  "earr-020",
                          "name":  "Liezl Earrings — Peach Sandstone / Gold Plated",
-                         "slug":  "liezl-earrings-le-001-23",
+                         "slug":  "liezl-earrings-le-001-20",
                          "category":  "earrings",
-                         "design_code":  "AE-023",
+                         "design_code":  "AE-020",
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Handmade Wire-Wrapped Crystal Earrings\nAdd a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat for yourself or a gift for someone special.\n\nProduct Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -646,11 +562,11 @@ var CATALOGUE = {
                          "soldOut":  false
                      },
                      {
-                         "id":  "earr-024",
+                         "id":  "earr-021",
                          "name":  "Liezl Earrings — Black Moonstone / Gold Plated",
-                         "slug":  "liezl-earrings-le-001-24",
+                         "slug":  "liezl-earrings-le-001-21",
                          "category":  "earrings",
-                         "design_code":  "AE-024",
+                         "design_code":  "AE-021",
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Handmade Wire-Wrapped Crystal Earrings\nAdd a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat for yourself or a gift for someone special.\n\nProduct Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -674,11 +590,11 @@ var CATALOGUE = {
                          "soldOut":  false
                      },
                      {
-                         "id":  "earr-025",
+                         "id":  "earr-022",
                          "name":  "Liezl Earrings — Amethyst / Stainless Steel",
-                         "slug":  "liezl-earrings-le-001-25",
+                         "slug":  "liezl-earrings-le-001-22",
                          "category":  "earrings",
-                         "design_code":  "AE-025",
+                         "design_code":  "AE-022",
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Handmade Wire-Wrapped Crystal Earrings\nAdd a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat for yourself or a gift for someone special.\n\nProduct Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -702,11 +618,11 @@ var CATALOGUE = {
                          "soldOut":  false
                      },
                      {
-                         "id":  "earr-026",
+                         "id":  "earr-023",
                          "name":  "Mila Earrings — Black Moonstone / Gold Plated",
-                         "slug":  "mila-earrings-me-001-26",
+                         "slug":  "mila-earrings-me-001-23",
                          "category":  "earrings",
-                         "design_code":  "AE-026",
+                         "design_code":  "AE-023",
                          "price":  249,
                          "originalPrice":  300,
                          "description":  "Handmade Wire-Wrapped Crystal Earrings\nAdd a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat for yourself or a gift for someone special.\n\nProduct Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 6.5cm; Width 2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -730,11 +646,11 @@ var CATALOGUE = {
                          "soldOut":  false
                      },
                      {
-                         "id":  "earr-027",
+                         "id":  "earr-024",
                          "name":  "Mila Earrings — Blue Lace Agate / Gold Plated",
-                         "slug":  "mila-earrings-me-001-27",
+                         "slug":  "mila-earrings-me-001-24",
                          "category":  "earrings",
-                         "design_code":  "AE-027",
+                         "design_code":  "AE-024",
                          "price":  249,
                          "originalPrice":  300,
                          "description":  "Handmade Wire-Wrapped Crystal Earrings\nAdd a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat for yourself or a gift for someone special.\n\nProduct Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 6.5cm; Width 2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -758,11 +674,11 @@ var CATALOGUE = {
                          "soldOut":  false
                      },
                      {
-                         "id":  "earr-028",
+                         "id":  "earr-025",
                          "name":  "Mila Earrings — Selenite / Gold Plated",
-                         "slug":  "mila-earrings-me-001-28",
+                         "slug":  "mila-earrings-me-001-25",
                          "category":  "earrings",
-                         "design_code":  "AE-028",
+                         "design_code":  "AE-025",
                          "price":  249,
                          "originalPrice":  300,
                          "description":  "Handmade Wire-Wrapped Crystal Earrings\nAdd a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat for yourself or a gift for someone special.\n\nProduct Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 6.5cm; Width 2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -786,11 +702,11 @@ var CATALOGUE = {
                          "soldOut":  false
                      },
                      {
-                         "id":  "earr-029",
+                         "id":  "earr-026",
                          "name":  "Mila Earrings — Tiger\u0027s Eye / Gold Plated",
-                         "slug":  "mila-earrings-me-001-29",
+                         "slug":  "mila-earrings-me-001-26",
                          "category":  "earrings",
-                         "design_code":  "AE-029",
+                         "design_code":  "AE-026",
                          "price":  249,
                          "originalPrice":  300,
                          "description":  "Handmade Wire-Wrapped Crystal Earrings\nAdd a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat for yourself or a gift for someone special.\n\nProduct Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 6.5cm; Width 2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -814,11 +730,11 @@ var CATALOGUE = {
                          "soldOut":  false
                      },
                      {
-                         "id":  "earr-030",
+                         "id":  "earr-027",
                          "name":  "Yuki Earrings — HQ Lavender Amethyst / Gold Plated",
-                         "slug":  "yuki-earrings-ye-001-30",
+                         "slug":  "yuki-earrings-ye-001-27",
                          "category":  "earrings",
-                         "design_code":  "AE-030",
+                         "design_code":  "AE-027",
                          "price":  299,
                          "originalPrice":  350,
                          "description":  "Handmade Wire-Wrapped Crystal Earrings\nAdd a touch of handcrafted elegance to your everyday style. Each pair is carefully made using natural crystal beads framed by detailed wirework. Lightweight and comfortable to wear, it makes a perfect treat for yourself or a gift for someone special.\n\nProduct Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural HQ Lavender Amethyst Teardrop Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 4cm; Width 1.1cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",

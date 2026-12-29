@@ -763,7 +763,8 @@ var CATALOGUE = {
                          "slug":  "ocean-wave-nl-005",
                          "category":  "necklaces",
                          "design_code":  "NL-005",
-                         "price":  200,
+                         "price":  169,
+                         "originalPrice":  200,
                          "description":  "Soothe your mind and speak your truth with the handcrafted Ocean Wave Spiral Pendant.\n\nFeatures our signature stainless steel spiral frame holding a smooth, vibrant Amazonite gemstone bead with soft sea-foam green and turquoise hues. Suspended on a durable, adjustable braided black cord.\n\n✨ Stone Meaning \u0026 Energy:\nKnown as the \"Stone of Hope and Harmony,\" Amazonite calms the nervous system and helps dispel negative energy, worry, and fear. It inspires clear communication, self-expression, and emotional balance, bringing a wave of peace to your day.\n\nPendant Frame: Non-tarnish \u0026 Hypoallergenic Stainless Steel\nMain Stone: Natural 9mm Amazonite Bead\nChain/Cord: Durable Black Braided Waxed Cord 45cm (adjustable)\nApproximate Pendant size: Length 5cm; Width 1.8cm\n\nStyle: Minimalist, Calm, Everyday Statement Piece",
                          "blurb":  "Soothe your mind and speak your truth with the handcrafted Ocean Wave Spiral Pendant.",
                          "images":  [
@@ -790,7 +791,8 @@ var CATALOGUE = {
                          "slug":  "stardust-nl-001",
                          "category":  "necklaces",
                          "design_code":  "NL-001",
-                         "price":  250,
+                         "price":  219,
+                         "originalPrice":  250,
                          "description":  "Embrace warmth, intuition, and inner strength with the handcrafted Stardust Spiral Pendant.\nFeatures our signature stainless steel spiral frame holding a natural Peach Moonstone bead, suspended on a comfortable, durable braided cord.\n\n✨ Stone Meaning \u0026 Energy:\nPeach Moonstone is known as the \"Stone of Emotional Healing and Divine Feminine Energy.\" It soothes stress, sparks creative intuition, and brings a warm, comforting glow to its wearer, making it a perfect daily talisman for confidence and inner peace.\n\nPendant Frame: Non-tarnish \u0026 Hypoallergenic Stainless Steel\nMain Stone: Natural 10mm Peach Sandstone Bead\nChain/Cord: Durable Black Braided Waxed Cord 45cm (adjustable)\nApproximate Pendant size: Length 5cm; Width 1.8cm\nStyle: Minimalist, Bohemian, Everyday Wear",
                          "blurb":  "Embrace warmth, intuition, and inner strength with the handcrafted Stardust Spiral Pendant. Features our signature stainless steel spiral frame holding a natural Peach Moonstone bead, suspended on a comforta...",
                          "images":  [
@@ -817,7 +819,8 @@ var CATALOGUE = {
                          "slug":  "citrine-aura-nl-003",
                          "category":  "necklaces",
                          "design_code":  "NL-003",
-                         "price":  220,
+                         "price":  189,
+                         "originalPrice":  220,
                          "description":  "Capture warmth, light, and abundance with the handcrafted Citrine Aura Pendant.\nFeatures an intricate stainless steel spiral frame delicately hand-wrapped with shimmering crystal accents, cascading down to a natural Citrine gemstone bead.\n\n✨ Stone Meaning \u0026 Energy:\nKnown as the \"Merchant\u0027s Stone\" or the \"Stone of Abundance,\" Citrine carries the power of the sun. It is believed to bring positive energy, optimism, success, and prosperity to its wearer while clearing away negative thoughts.\n\nPendant Frame: Non-tarnish \u0026 Hypoallergenic Stainless Steel\nMain Stone: Natural 10MM Citrine Bead\nAccent Beads: Shimmering Faceted Crystal Beads\nChain/Cord: Durable Black Braided Waxed Cord 45cm (adjustable)\nApproximate Pendant size: Length 5cm; Width 2.5cm\nStyle: Celestial, Bohemian, Everyday Statement Piece",
                          "blurb":  "Capture warmth, light, and abundance with the handcrafted Citrine Aura Pendant. Features an intricate stainless steel spiral frame delicately hand-wrapped with shimmering crystal accents, cascading down to a...",
                          "images":  [
@@ -844,7 +847,8 @@ var CATALOGUE = {
                          "slug":  "lucky-jade-nl-011",
                          "category":  "necklaces",
                          "design_code":  "NL-011",
-                         "price":  250,
+                         "price":  219,
+                         "originalPrice":  250,
                          "description":  "Invite luck, protection, and serenity into your everyday life with the handcrafted Lucky Turn Jade Pendant.\nFeatures a smooth, thick-cut Natural Jadeite Jade donut bead stringed directly onto a clean, durable braided black cord. A timeless, minimalist piece designed for effortless daily wear.\n\n✨ Stone Meaning \u0026 Energy:\nKnown as the \"Stone of Heaven and Eternal Good Fortune,\" Jadeite Jade brings tranquility, wisdom, and emotional balance. Its soothing green energy shields against negative vibes, promotes prosperity, and helps keep your spirit grounded and peaceful.\n\nMain Stone: Natural Jadeite Jade (Ice/Celadon Jade) 14mmx18mm\nDesign: Minimalist Donut / Circle Pendant\nChain/Cord: Durable Black Braided Waxed Cord 45cm and 60cm (adjustable)\nStyle: Zen, Minimalist, Unisex Everyday Wear",
                          "blurb":  "Invite luck, protection, and serenity into your everyday life with the handcrafted Lucky Turn Jade Pendant. Features a smooth, thick-cut Natural Jadeite Jade donut bead stringed directly onto a clean, durabl...",
                          "images":  [
@@ -871,7 +875,8 @@ var CATALOGUE = {
                          "slug":  "halo-dream-nl-008",
                          "category":  "necklaces",
                          "design_code":  "NL-008",
-                         "price":  200,
+                         "price":  169,
+                         "originalPrice":  200,
                          "description":  "Shield your energy and focus your mind with the handcrafted Halo Dream Pendant.\nFeatures an open stainless steel teardrop hoop with intricate loop connectors, suspending a mesmerizing Dream Tiger\u0027s Eye gemstone bead. Suspended on a durable braided black cord for a striking, balanced look.\n\n✨ Stone Meaning \u0026 Energy:\nKnown as a \"Stone of Protection, Focus, and Inner Clarity,\" Dream Tiger\u0027s Eye combines grounding energy with mental sharpness. It helps ward off negative energies, builds self-confidence, and supports clear decision-making when working toward your goals.\n\nPendant Frame: Non-tarnish \u0026 Hypoallergenic Stainless Steel\nMain Stone: Natural 10mm Dream Tiger\u0027s Eye Bead\nChain/Cord: Durable Black Braided Waxed Cord 60cm (adjustable)\nApproximate Pendant size: Length 4.5cm; Width 3cm\nStyle: Geometric, Minimalist, Everyday Statement Piece",
                          "blurb":  "Shield your energy and focus your mind with the handcrafted Halo Dream Pendant. Features an open stainless steel teardrop hoop with intricate loop connectors, suspending a mesmerizing Dream Tiger\u0027s Eye gemst...",
                          "images":  [
@@ -898,7 +903,8 @@ var CATALOGUE = {
                          "slug":  "purple-drop-nl-009",
                          "category":  "necklaces",
                          "design_code":  "NL-009",
-                         "price":  200,
+                         "price":  169,
+                         "originalPrice":  200,
                          "description":  "Find tranquility, protection, and spiritual balance with the handcrafted Purple Drop Pendant.\nFeatures an open stainless steel teardrop hoop with detailed loop connectors, framing a rich Amethyst gemstone bead. Suspended on a durable braided black cord for an effortless, royal accent.\n\n✨ Stone Meaning \u0026 Energy:\nRenowned as the \"Stone of Peace and Intuition,\" Amethyst helps calm an overactive mind, relieves stress, and promotes deep restful sleep. It serves as a powerful protective stone that clears negative energy and enhances spiritual connection.\n\nPendant Frame: Non-tarnish \u0026 Hypoallergenic Stainless Steel\nMain Stone: Natural 10mm Amethyst Bead\nChain/Cord: Durable Black Braided Waxed Cord 60cm (adjustable)\nApproximate Pendant size: Length 4.5cm; Width 3cm\nStyle: Mystic, Geometric, Everyday Statement Piece",
                          "blurb":  "Find tranquility, protection, and spiritual balance with the handcrafted Purple Drop Pendant. Features an open stainless steel teardrop hoop with detailed loop connectors, framing a rich Amethyst gemstone be...",
                          "images":  [
@@ -925,7 +931,8 @@ var CATALOGUE = {
                          "slug":  "north-star-nl-007",
                          "category":  "necklaces",
                          "design_code":  "NL-007",
-                         "price":  200,
+                         "price":  169,
+                         "originalPrice":  200,
                          "description":  "Attract good fortune, harmony, and guidance with the handcrafted North Star Pendant.\n\nFeatures a sleek, modern 4-point star stainless steel frame holding a smooth, natural Xiuyu Jade gemstone bead. Suspended on a durable braided black cord for a clean, eye-catching daily accent.\n\n✨ Stone Meaning \u0026 Energy:\nXiuyu Jade (Xiuyan Jade) is known as a \"Stone of Prosperity, Harmony, and Healing.\" It carries gentle, grounding energies that promote peace, emotional balance, and luck. It helps clear negative feelings and attracts positive opportunities into your life.\n\nPendant Frame: Non-tarnish \u0026 Hypoallergenic Stainless Steel\nMain Stone: Natural 11mm Xiuyu Jade Bead\nChain/Cord: Durable Black Braided Waxed Cord 45cm (adjustable)\nApproximate Pendant size: Length 5cm; Width 2.8cm\nStyle: Minimalist, Celestial, Everyday Statement Piece",
                          "blurb":  "Attract good fortune, harmony, and guidance with the handcrafted North Star Pendant.",
                          "images":  [
@@ -952,7 +959,8 @@ var CATALOGUE = {
                          "slug":  "amethyst-spiral-nl-012",
                          "category":  "necklaces",
                          "design_code":  "NL-012",
-                         "price":  200,
+                         "price":  169,
+                         "originalPrice":  200,
                          "description":  "Find tranquility, protection, and inner peace with the handcrafted Stardust Spiral Pendant.   Features our signature stainless steel spiral frame holding a rich Amethyst gemstone bead. Suspended on a durable, comfortable braided black cord for an effortless everyday look.  \n\n✨ Stone Meaning \u0026 Energy: Renowned as the \"Stone of Peace and Intuition,\" Amethyst helps calm an overactive mind, relieves daily stress, and promotes deep emotional balance. It serves as a powerful protective stone that clears negative energy and enhances spiritual clarity.\n\nPendant Frame: Non-Tarnish \u0026 Hypoallergenic Stainless Steel\nMain Stone: Natural 11mm Amethyst Bead\nChain/Cord: Durable Black Braided Waxed Cord 45cm (adjustable)\nApproximate Pendant size: Length 5cm; Width 1.8cm\nStyle: Minimalist, Mystic, Everyday Statement Piece",
                          "blurb":  "Find tranquility, protection, and inner peace with the handcrafted Stardust Spiral Pendant. Features our signature stainless steel spiral frame holding a rich Amethyst gemstone bead. Suspended on a durable, ...",
                          "images":  [
@@ -979,7 +987,8 @@ var CATALOGUE = {
                          "slug":  "radiant-star-nl-010",
                          "category":  "necklaces",
                          "design_code":  "NL-010",
-                         "price":  200,
+                         "price":  169,
+                         "originalPrice":  200,
                          "description":  "Attract abundance, joy, and positive energy with the handcrafted Radiant Star Pendant.\nFeatures a striking, modern stainless steel starburst frame suspending a luminous, sun-kissed Citrine gemstone bead. Finished with a durable braided black cord for a vibrant, uplifting daily accent.\n\n✨ Stone Meaning \u0026 Energy:\nCelebrated as the \"Merchant\u0027s Stone\" or \"Stone of Success,\" Citrine radiates bright, positive energy that encourages optimism, wealth, and self-confidence. It helps clear away negative thoughts and fills your day with warm, solar vitality.\n\nPendant Frame: Non-tarnish \u0026 Hypoallergenic Stainless Steel\nMain Stone: Natural 11mm Citrine Bead\nChain/Cord: Durable Black Braided Waxed Cord 60cm (adjustable)\nApproximate Pendant size: Length 5.5cm; Width 3.4cm\nStyle: Radiant, Minimalist, Everyday Statement Piece",
                          "blurb":  "Attract abundance, joy, and positive energy with the handcrafted Radiant Star Pendant. Features a striking, modern stainless steel starburst frame suspending a luminous, sun-kissed Citrine gemstone bead. Fin...",
                          "images":  [
@@ -1006,7 +1015,8 @@ var CATALOGUE = {
                          "slug":  "labradorite-spiral-nl-004",
                          "category":  "necklaces",
                          "design_code":  "NL-004",
-                         "price":  200,
+                         "price":  169,
+                         "originalPrice":  200,
                          "description":  "Awaken your inner magic and intuition with the handcrafted Labradorite Spiral Pendant.\nFeatures our signature stainless steel spiral frame holding a natural Labradorite gemstone bead that reveals a stunning blue flash when it catches the light. Suspended on a durable, comfortable braided black cord for an effortless everyday look.\n\n✨ Stone Meaning \u0026 Energy:\nKnown as the \"Stone of Magic and Transformation,\" Labradorite enhances intuition, protects your energy aura, and stimulates mental clarity. It helps unleash your inner potential and guides you through change with confidence and strength.\n\nPendant Frame: Non-tarnish \u0026 Hypoallergenic Stainless Steel\nMain Stone: Natural 10mm Labradorite Bead\nChain/Cord: Durable Black Braided Waxed Cord 45cm (adjustable)\nApproximate Pendant size: Length 5cm; Width 1.8cm\nStyle: Minimalist, Mystic, Everyday Wear",
                          "blurb":  "Awaken your inner magic and intuition with the handcrafted Labradorite Spiral Pendant. Features our signature stainless steel spiral frame holding a natural Labradorite gemstone bead that reveals a stunning ...",
                          "images":  [
@@ -1033,7 +1043,8 @@ var CATALOGUE = {
                          "slug":  "celestial-whirl-nl-006",
                          "category":  "necklaces",
                          "design_code":  "NL-006",
-                         "price":  220,
+                         "price":  189,
+                         "originalPrice":  220,
                          "description":  "Embrace new beginnings, inner peace, and feminine energy with the handcrafted Celestial Whirl Pendant.\nFeatures an intricate stainless steel spiral frame wrapped with shimmering crystal accents, leading down to a luminous White Moonstone gemstone bead. Suspended on a durable braided black cord for a serene, elegant look.\n\n✨ Stone Meaning \u0026 Energy:\nKnown as the \"Stone of New Beginnings,\" White Moonstone is deeply connected to intuition, emotional balance, and lunar energy. It helps soothe stress, enhances divine feminine strength, and brings clarity and calm during life\u0027s transitions.\n\nPendant Frame: Non-tarnish \u0026 Hypoallergenic Stainless Steel\nMain Stone: Natural 10mm White Moonstone Gemstone Bead\nAccent Beads: Shimmering Faceted Crystal Beads\nChain/Cord: Durable Black Braided Waxed Cord  60cm (adjustable)\nApproximate Pendant size: Length 5cm; Width 2.5cm\nStyle: Celestial, Ethereal, Everyday Statement Piece",
                          "blurb":  "Embrace new beginnings, inner peace, and feminine energy with the handcrafted Celestial Whirl Pendant. Features an intricate stainless steel spiral frame wrapped with shimmering crystal accents, leading down...",
                          "images":  [
@@ -1060,7 +1071,8 @@ var CATALOGUE = {
                          "slug":  "charmed-heart-nl-002",
                          "category":  "necklaces",
                          "design_code":  "NL-002",
-                         "price":  200,
+                         "price":  169,
+                         "originalPrice":  200,
                          "description":  "Ignite your passion, confidence, and vital energy with the handcrafted Charmed Heart Pendant.\nFeatures an open stainless steel heart frame with elegant inner wire detailing, suspending a rich, fiery Red Carnelian gemstone bead. Finished with a durable braided black cord for a romantic yet bold statement.\n\n✨ Stone Meaning \u0026 Energy:\nKnown as the \"Stone of Motivation and Courage,\" Carnelian stimulates creativity, restores vitality, and promotes bold action. It is a powerful stone for overcoming procrastination and anchoring passion and self-trust in your daily life.\n\nPendant Frame: Non-tarnish \u0026 Hypoallergenic Stainless Steel\nMain Stone: Natural 8mm Red Carnelian Bead\nChain/Cord: Durable Black Braided Waxed Cord 60cm (adjustable)\nApproximate Pendant size: Length 5cm; Width 1.8cm",
                          "blurb":  "Ignite your passion, confidence, and vital energy with the handcrafted Charmed Heart Pendant. Features an open stainless steel heart frame with elegant inner wire detailing, suspending a rich, fiery Red Carn...",
                          "images":  [

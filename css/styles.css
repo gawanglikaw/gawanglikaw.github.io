@@ -481,6 +481,16 @@ img {
   background: var(--cream-2);
   border-block: 1px solid var(--line);
 }
+.colours.in-grid {
+  grid-column: 1 / -1;
+  padding: 0.6rem 0 0.2rem;
+  background: transparent;
+  border-block: 0;
+}
+.colours.in-grid .wrap {
+  width: 100%;
+  margin: 0;
+}
 
 .section-head {
   display: flex;
@@ -662,13 +672,13 @@ img {
   position: absolute;
   top: 0.75rem;
   left: 0.75rem;
-  padding: 0.25rem 0.65rem;
+  padding: 0.2rem 0.5rem;
   border-radius: 3px;
   background: rgba(251, 247, 240, 0.94);
   color: var(--wine);
-  font-size: 0.64rem;
+  font-size: 0.56rem;
   font-weight: 500;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
 }
 .badge-soldout {
@@ -684,8 +694,8 @@ img {
   align-items: center;
   gap: 1rem;
   margin: 0.4rem 0 0;
-  font-size: 0.7rem;
-  letter-spacing: 0.2em;
+  font-size: 0.62rem;
+  letter-spacing: 0.18em;
   text-transform: uppercase;
   color: var(--gold-deep);
 }
@@ -1829,8 +1839,8 @@ img {
   .badge {
     top: 0.45rem;
     left: 0.45rem;
-    padding: 0.2rem 0.4rem;
-    font-size: 0.55rem;
+    padding: 0.16rem 0.35rem;
+    font-size: 0.5rem;
   }
 
   /* product popup: full width, tighter padding, shorter art */

@@ -366,39 +366,11 @@ var CATALOGUE = {
                          "soldOut":  false
                      },
                      {
-                         "id":  "earr-014",
-                         "name":  "Liezl Earrings — Blue Lace Agate / Gold Plated",
-                         "slug":  "liezl-earrings-le-001-14",
-                         "category":  "earrings",
-                         "design_code":  "AE-014",
-                         "price":  199,
-                         "originalPrice":  230,
-                         "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "images":  [
-                                        {
-                                            "local":  "images/catalog/liezl-earrings-le-001-1.webp",
-                                            "variant_id":  "44e0395d-c3d1-498b-b225-ed0973cc11c7",
-                                            "alt":  "Liezl Earrings - Blue Lace Agate / Gold Plated"
-                                        }
-                                    ],
-                         "variants":  [
-                                          {
-                                              "id":  "44e0395d-c3d1-498b-b225-ed0973cc11c7",
-                                              "crystal":  "Blue Lace Agate",
-                                              "material":  "Gold Plated",
-                                              "stock":  1,
-                                              "image":  "images/catalog/liezl-earrings-le-001-1.webp"
-                                          }
-                                      ],
-                         "soldOut":  false
-                     },
-                     {
                          "id":  "earr-015",
                          "name":  "Liezl Earrings — Orange Carnelian / Gold Plated",
                          "slug":  "liezl-earrings-le-001-15",
                          "category":  "earrings",
-                         "design_code":  "AE-015",
+                         "design_code":  "AE-014",
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -426,7 +398,7 @@ var CATALOGUE = {
                          "name":  "Liezl Earrings — Tiger\u0027s Eye / Gold Plated",
                          "slug":  "liezl-earrings-le-001-16",
                          "category":  "earrings",
-                         "design_code":  "AE-016",
+                         "design_code":  "AE-015",
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -454,7 +426,7 @@ var CATALOGUE = {
                          "name":  "Liezl Earrings — Rhodonite / Gold Plated",
                          "slug":  "liezl-earrings-le-001-17",
                          "category":  "earrings",
-                         "design_code":  "AE-017",
+                         "design_code":  "AE-016",
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -478,39 +450,11 @@ var CATALOGUE = {
                          "soldOut":  false
                      },
                      {
-                         "id":  "earr-018",
-                         "name":  "Liezl Earrings — Selenite / Gold Plated",
-                         "slug":  "liezl-earrings-le-001-18",
-                         "category":  "earrings",
-                         "design_code":  "AE-018",
-                         "price":  199,
-                         "originalPrice":  230,
-                         "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "blurb":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
-                         "images":  [
-                                        {
-                                            "local":  "images/catalog/liezl-earrings-le-001-1.webp",
-                                            "variant_id":  "8eb67fc2-c494-489c-934c-acb45d198850",
-                                            "alt":  "Liezl Earrings - Selenite / Gold Plated"
-                                        }
-                                    ],
-                         "variants":  [
-                                          {
-                                              "id":  "8eb67fc2-c494-489c-934c-acb45d198850",
-                                              "crystal":  "Selenite",
-                                              "material":  "Gold Plated",
-                                              "stock":  1,
-                                              "image":  "images/catalog/liezl-earrings-le-001-1.webp"
-                                          }
-                                      ],
-                         "soldOut":  false
-                     },
-                     {
                          "id":  "earr-019",
                          "name":  "Liezl Earrings — Red Carnelian / Gold Plated",
                          "slug":  "liezl-earrings-le-001-19",
                          "category":  "earrings",
-                         "design_code":  "AE-019",
+                         "design_code":  "AE-017",
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -538,7 +482,7 @@ var CATALOGUE = {
                          "name":  "Liezl Earrings — Peach Sandstone / Gold Plated",
                          "slug":  "liezl-earrings-le-001-20",
                          "category":  "earrings",
-                         "design_code":  "AE-020",
+                         "design_code":  "AE-018",
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -566,7 +510,7 @@ var CATALOGUE = {
                          "name":  "Liezl Earrings — Black Moonstone / Gold Plated",
                          "slug":  "liezl-earrings-le-001-21",
                          "category":  "earrings",
-                         "design_code":  "AE-021",
+                         "design_code":  "AE-019",
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -594,7 +538,7 @@ var CATALOGUE = {
                          "name":  "Liezl Earrings — Amethyst / Stainless Steel",
                          "slug":  "liezl-earrings-le-001-22",
                          "category":  "earrings",
-                         "design_code":  "AE-022",
+                         "design_code":  "AE-020",
                          "price":  199,
                          "originalPrice":  230,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 5cm; Width 0.8cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -622,7 +566,7 @@ var CATALOGUE = {
                          "name":  "Mila Earrings — Black Moonstone / Gold Plated",
                          "slug":  "mila-earrings-me-001-23",
                          "category":  "earrings",
-                         "design_code":  "AE-023",
+                         "design_code":  "AE-021",
                          "price":  249,
                          "originalPrice":  300,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 6.5cm; Width 2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -650,7 +594,7 @@ var CATALOGUE = {
                          "name":  "Mila Earrings — Blue Lace Agate / Gold Plated",
                          "slug":  "mila-earrings-me-001-24",
                          "category":  "earrings",
-                         "design_code":  "AE-024",
+                         "design_code":  "AE-022",
                          "price":  249,
                          "originalPrice":  300,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 6.5cm; Width 2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -678,7 +622,7 @@ var CATALOGUE = {
                          "name":  "Mila Earrings — Selenite / Gold Plated",
                          "slug":  "mila-earrings-me-001-25",
                          "category":  "earrings",
-                         "design_code":  "AE-025",
+                         "design_code":  "AE-023",
                          "price":  249,
                          "originalPrice":  300,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 6.5cm; Width 2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -706,7 +650,7 @@ var CATALOGUE = {
                          "name":  "Mila Earrings — Tiger\u0027s Eye / Gold Plated",
                          "slug":  "mila-earrings-me-001-26",
                          "category":  "earrings",
-                         "design_code":  "AE-026",
+                         "design_code":  "AE-024",
                          "price":  249,
                          "originalPrice":  300,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural 8mm Crystal Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 6.5cm; Width 2cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
@@ -734,7 +678,7 @@ var CATALOGUE = {
                          "name":  "Yuki Earrings — HQ Lavender Amethyst / Gold Plated",
                          "slug":  "yuki-earrings-ye-001-27",
                          "category":  "earrings",
-                         "design_code":  "AE-027",
+                         "design_code":  "AE-025",
                          "price":  299,
                          "originalPrice":  350,
                          "description":  "Product Details:\nCraftsmanship: 100% Handcrafted wirework design\nMaterials: Natural HQ Lavender Amethyst Teardrop Beads and Tarnish-Resistant Wire (Stainless Steel or Gold-Plated)\nApproximate size: Length 4cm; Width 1.1cm\nPackaging: Comes with an earring display card inside a protective thick zip pouch\nInclusions: Packaged in an eco-friendly Kraft Box with a FREE mini jewelry cleaning cloth",
